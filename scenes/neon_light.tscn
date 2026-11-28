@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://dbehlgms8be60"]
+
+[ext_resource type="Material" uid="uid://cmhpeymkwrdc6" path="res://models/materials/metal.tres" id="1_tc4d5"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_svfxm"]
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_2oq17"]
+top_radius = 0.03
+bottom_radius = 0.03
+height = 1.5
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_licdj"]
+size = Vector2(0.2, 1.6)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_21vab"]
+size = Vector2(0.1, 1.6)
+
+[node name="Neon Light" type="AreaLight3D" unique_id=724810367]
+transform = Transform3D(1, 8.742278e-08, -8.742278e-08, 8.742278e-08, -4.3711378e-08, 1, 8.742278e-08, -1, -4.371139e-08, 0, 0, 0)
+area_size = Vector2(0.19880772, 1.4965754)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=143949443]
+transform = Transform3D(-1, -8.742277e-08, -1.7484555e-07, -8.7422805e-08, 1, 8.742275e-08, 1.7484555e-07, 8.7422755e-08, -1, -0.00094862527, -0.024603589, 0.023159875)
+material_override = SubResource("StandardMaterial3D_svfxm")
+mesh = SubResource("CylinderMesh_2oq17")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=1526009493]
+transform = Transform3D(-1, -1.7484555e-07, 8.742276e-08, -8.74228e-08, 4.3711363e-08, -1, 1.7484555e-07, -1, -4.3711374e-08, -0.000948609, -0.024603592, 0.09061962)
+material_override = ExtResource("1_tc4d5")
+mesh = SubResource("PlaneMesh_licdj")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="." unique_id=1852039054]
+transform = Transform3D(-1.3113416e-07, 1, 8.742276e-08, 4.3711356e-08, 8.742278e-08, -1, -1, -1.3113416e-07, -4.3711374e-08, 0.094811015, -0.024603575, 0.03863717)
+material_override = ExtResource("1_tc4d5")
+mesh = SubResource("PlaneMesh_21vab")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="." unique_id=303627770]
+transform = Transform3D(-1.3113416e-07, 1, 8.742276e-08, 4.3711356e-08, 8.742278e-08, -1, -1, -1.3113416e-07, -4.3711374e-08, -0.094811015, -0.024603596, 0.0386372)
+material_override = ExtResource("1_tc4d5")
+mesh = SubResource("PlaneMesh_21vab")
+
+[node name="AreaLight3D" type="AreaLight3D" parent="." unique_id=1165427276]
+transform = Transform3D(-1, -1.7484555e-07, 8.742277e-08, -1.7484555e-07, 1, 8.742278e-08, -8.742279e-08, 8.742276e-08, -1, 0, 0, 0)
+area_size = Vector2(0.18312041, 1.5073671)

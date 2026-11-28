@@ -1,0 +1,9 @@
+Models:
+	Bar: https://sketchfab.com/3d-models/wooden-bar-f4f9231e73d64e3683d6ff19993d8fad
+	Wood texture: https://www.magnific.com/free-photo/dark-brown-wood-texture-background-with-design-space_21631223.htm
+	Floor texture: https://polyhaven.com/a/herringbone_parquet
+	Headcrab: https://sketchfab.com/3d-models/headcrab-classic-ec9f938b732a48e0b64cec197328e38b
+	Barrels: Half Life 2
+Musik: 
+	Bar: https://www.youtube.com/watch?v=_4-pwb99mMU
+	HalfLife2: https://www.youtube.com/watch?v=1KBP6qPtV6Q

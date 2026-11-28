@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://wkewrd4huthb"]
+
+[ext_resource type="PackedScene" uid="uid://ss4ec1shbbps" path="res://models/Barrel.glb" id="1_tetkk"]
+
+[node name="Headcrab_reference" unique_id=1014248520 instance=ExtResource("1_tetkk")]
+
+[node name="prop_physics_2610_001" parent="." index="0" unique_id=798971096]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)

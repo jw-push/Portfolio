@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://gfggawsfoyxp"]
+
+[ext_resource type="PackedScene" uid="uid://cs4tnbi17op03" path="res://models/bilderrahmen.glb" id="1_q7572"]
+[ext_resource type="Material" uid="uid://cacihborfgasx" path="res://models/materials/new_standard_material_3d.tres" id="2_q7572"]
+
+[node name="Frame" unique_id=1765054060 instance=ExtResource("1_q7572")]
+
+[node name="Cube" parent="." index="0" unique_id=1987551758]
+surface_material_override/0 = ExtResource("2_q7572")

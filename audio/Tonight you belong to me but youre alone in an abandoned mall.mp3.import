@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dpbeuvfyrhc40"
+path="res://.godot/imported/Tonight you belong to me but youre alone in an abandoned mall.mp3-4d45a8aa48e83429eec3ce860631f4ad.mp3str"
+
+[deps]
+
+source_file="res://audio/Tonight you belong to me but youre alone in an abandoned mall.mp3"
+dest_files=["res://.godot/imported/Tonight you belong to me but youre alone in an abandoned mall.mp3-4d45a8aa48e83429eec3ce860631f4ad.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

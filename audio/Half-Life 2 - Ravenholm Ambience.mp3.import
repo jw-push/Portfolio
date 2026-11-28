@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://d3x4h56bec6vq"
+path="res://.godot/imported/Half-Life 2 - Ravenholm Ambience.mp3-14cf70751713000ea8e4c10d877d2691.mp3str"
+
+[deps]
+
+source_file="res://audio/Half-Life 2 - Ravenholm Ambience.mp3"
+dest_files=["res://.godot/imported/Half-Life 2 - Ravenholm Ambience.mp3-14cf70751713000ea8e4c10d877d2691.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cacihborfgasx"]
+
+[ext_resource type="Texture2D" uid="uid://cgijppe2lqbga" path="res://models/textures/160419.jpg" id="1_pdkko"]
+
+[resource]
+albedo_texture = ExtResource("1_pdkko")
+uv1_offset = Vector3(-1.135, 0, 0)

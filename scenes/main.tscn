@@ -1,0 +1,796 @@
+[gd_scene format=3 uid="uid://b7g6khc46afjs"]
+
+[ext_resource type="Script" uid="uid://ber5hgmlrubqh" path="res://scripts/main.gd" id="1_dnhof"]
+[ext_resource type="Texture2D" uid="uid://2rhgpdienk04" path="res://models/textures/herringbone_parquet_diff_1k.png" id="1_dp3eg"]
+[ext_resource type="PackedScene" uid="uid://3ev26hkbje8c" path="res://scenes/speech_bubble.tscn" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://br4ok6ot0lrus" path="res://scenes/player.tscn" id="2_0wfyh"]
+[ext_resource type="MeshLibrary" uid="uid://c484tnjjg3nc0" path="res://models/wall_library-17.tres" id="3_1v6qk"]
+[ext_resource type="PackedScene" uid="uid://dbehlgms8be60" path="res://scenes/neon_light.tscn" id="4_kf5aa"]
+[ext_resource type="Texture2D" uid="uid://buxynulvlo53y" path="res://img/Baarkeeping.png" id="4_tefeu"]
+[ext_resource type="AudioStream" uid="uid://uupoelt81yw3" path="res://audio/Fast Zombie Scream.mp3" id="5_j2jfr"]
+[ext_resource type="Texture2D" uid="uid://cfe3di48jy287" path="res://img/Baarkeeping_2.png" id="5_muem4"]
+[ext_resource type="PackedScene" uid="uid://biov5vxi7p4ti" path="res://models/wooden_bar/scene.gltf" id="5_o6xl0"]
+[ext_resource type="Texture2D" uid="uid://dfqx4vp63w7s4" path="res://img/angostura-bitters_pixel.png" id="5_tipki"]
+[ext_resource type="Texture2D" uid="uid://clpuchapn3fth" path="res://img/Baarkeeping_3.png" id="6_dp3eg"]
+[ext_resource type="PackedScene" uid="uid://gfggawsfoyxp" path="res://scenes/frame.tscn" id="6_tipki"]
+[ext_resource type="Texture2D" uid="uid://d1wu82y8avrb7" path="res://img/Baarkeeping_4.png" id="7_0ld40"]
+[ext_resource type="PackedScene" uid="uid://bml6bp3wxkosm" path="res://scenes/pedestal.tscn" id="7_o6xl0"]
+[ext_resource type="Texture2D" uid="uid://cl27wqmbdmyng" path="res://img/Baarkeeping_5.png" id="8_gqmmt"]
+[ext_resource type="Texture2D" uid="uid://bsqlx76yxqdv2" path="res://img/bar-bowl_pixel.png" id="10_yc10j"]
+[ext_resource type="Texture2D" uid="uid://7rwudknibr7r" path="res://img/lime-pixel.png" id="11_jscy8"]
+[ext_resource type="Texture2D" uid="uid://ckihhkc3y5tx6" path="res://img/lime-half_pixel.png" id="12_pm3ni"]
+[ext_resource type="Texture2D" uid="uid://bev6pv8d7g7bp" path="res://img/tequila_pixel.png" id="13_y6deb"]
+[ext_resource type="Texture2D" uid="uid://bwwsaw5aj4dt2" path="res://img/dry-vermouth_pixel.png" id="14_og1vs"]
+[ext_resource type="Texture2D" uid="uid://bxem42rpo77mm" path="res://img/book_7.png" id="16_0ld40"]
+[ext_resource type="PackedScene" uid="uid://dt86u4nlil7s5" path="res://models/headcrab_classic.glb" id="20_gqmmt"]
+[ext_resource type="PackedScene" uid="uid://g0yk4al2o65e" path="res://scenes/speaker.tscn" id="21_bjg73"]
+[ext_resource type="Texture2D" uid="uid://cicmg062j40ps" path="res://img/HL2.png" id="21_y6deb"]
+[ext_resource type="AudioStream" uid="uid://b2lvmswi0ddpt" path="res://audio/Grandfathers Clock.mp3" id="22_ids8r"]
+[ext_resource type="Texture2D" uid="uid://dupwy3216vkhh" path="res://img/HL2_2.jpg" id="22_og1vs"]
+[ext_resource type="Texture2D" uid="uid://cd6eo3ws0bcf0" path="res://img/HL2_3.png" id="23_2wyq8"]
+[ext_resource type="VideoStream" uid="uid://b4vrygd6g7k0b" path="res://img/HL2_4.ogv" id="24_vxglm"]
+[ext_resource type="Material" uid="uid://cacihborfgasx" path="res://models/materials/new_standard_material_3d.tres" id="25_fuf3a"]
+[ext_resource type="PackedScene" uid="uid://wkewrd4huthb" path="res://models/barrel.tscn" id="26_pibwh"]
+[ext_resource type="Texture2D" uid="uid://cow3ahnqxfy7i" path="res://img/Kohmi.png" id="27_c6pm6"]
+[ext_resource type="AudioStream" uid="uid://dwgt3wpvcbbhq" path="res://audio/HL2_4.mp3" id="27_ty1g6"]
+[ext_resource type="Texture2D" uid="uid://daqb5at0jb0id" path="res://img/Kohmi_2.png" id="28_5he1u"]
+[ext_resource type="Texture2D" uid="uid://dqv07brpve1dt" path="res://img/Kohmi_6.png" id="29_5poiv"]
+[ext_resource type="Texture2D" uid="uid://cmgisx3sdb305" path="res://img/Kohmi_7.png" id="30_2cjbq"]
+[ext_resource type="Texture2D" uid="uid://jemq6uhtvn1j" path="res://img/Kohmi_8.png" id="31_chjal"]
+[ext_resource type="AudioStream" uid="uid://d3x4h56bec6vq" path="res://audio/Half-Life 2 - Ravenholm Ambience.mp3" id="31_dnhof"]
+[ext_resource type="Texture2D" uid="uid://byepwlriu0a4c" path="res://img/Kohmi_9.png" id="32_cjqg0"]
+[ext_resource type="Script" uid="uid://bpdk34fedjbs" path="res://scripts/fire_light.gd" id="33_augu2"]
+[ext_resource type="Texture2D" uid="uid://bahj7mu0u6ofx" path="res://img/Kohmi_10.png" id="33_vchkt"]
+[ext_resource type="PackedScene" uid="uid://b6iwqiv8n4k1d" path="res://scenes/spot_light_custom.tscn" id="34_tm6hj"]
+[ext_resource type="Texture2D" uid="uid://nvpqdebvdykq" path="res://img/Kohmi_5.png" id="34_txyw0"]
+[ext_resource type="Texture2D" uid="uid://lyqyhsbcvjto" path="res://img/Kohmi_4.png" id="35_vc5cj"]
+[ext_resource type="Texture2D" uid="uid://bfun6avete5q2" path="res://img/Kohmi_3.png" id="36_nvyfr"]
+[ext_resource type="PackedScene" uid="uid://byrpnjje44v2a" path="res://models/Kohmi_robot.glb" id="37_ty1g6"]
+[ext_resource type="Texture2D" uid="uid://camtxiex82t3d" path="res://img/GameDesign.jpg" id="38_vc5cj"]
+[ext_resource type="Texture2D" uid="uid://b5m3buu5gtxcg" path="res://img/GameDesign_3.png" id="39_nvyfr"]
+[ext_resource type="Texture2D" uid="uid://doy8mjmui8pm0" path="res://img/GameDesign_5.png" id="40_ty1g6"]
+[ext_resource type="Texture2D" uid="uid://cklnp72iejkxw" path="res://img/GameDesign_2.png" id="41_j2jfr"]
+[ext_resource type="Texture2D" uid="uid://cum7qambcm3to" path="res://img/GameDesign_4.png" id="42_bjg73"]
+[ext_resource type="AudioStream" uid="uid://dklqiyplkxeyu" path="res://audio/Upbeat Funk Retro by Infraction [No Copyright Music] Funk Up.mp3" id="43_1v6qk"]
+[ext_resource type="Texture2D" uid="uid://dakfuuqhv1j65" path="res://img/GameJam.png" id="43_bu4jf"]
+[ext_resource type="Texture2D" uid="uid://bh7rkvjgyevus" path="res://img/GameJam_3.png" id="44_o7ddy"]
+[ext_resource type="Texture2D" uid="uid://bcl0w1ik4qte3" path="res://img/GameJam_4.png" id="45_0loja"]
+[ext_resource type="Texture2D" uid="uid://tx3yxfumc8sx" path="res://img/GameJam_2.png" id="46_ids8r"]
+[ext_resource type="VideoStream" uid="uid://8u3j8kiua7fl" path="res://img/Gameplay.ogv" id="47_dnhof"]
+[ext_resource type="AudioStream" uid="uid://oo4mqkp36uc3" path="res://audio/Gameplay.mp3" id="49_j2jfr"]
+[ext_resource type="AudioStream" uid="uid://dpbeuvfyrhc40" path="res://audio/Tonight you belong to me but youre alone in an abandoned mall.mp3" id="50_1v6qk"]
+[ext_resource type="AudioStream" uid="uid://kf5bb2bwi3ff" path="res://audio/workTillDawn.mp3" id="55_augu2"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_sgp6g"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_o5qli"]
+sky_material = SubResource("ProceduralSkyMaterial_sgp6g")
+
+[sub_resource type="Environment" id="Environment_0wfyh"]
+background_mode = 2
+sky = SubResource("Sky_o5qli")
+ambient_light_sky_contribution = 0.05
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_licdj"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_licdj"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dp3eg"]
+albedo_texture = ExtResource("1_dp3eg")
+uv1_scale = Vector3(28.225, 28.225, 28.225)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1v6qk"]
+cull_mode = 1
+albedo_color = Color(0.27752772, 0.27752772, 0.27752772, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_j2jfr"]
+size = Vector3(5.2293153, 0.9560547, 1.0927734)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2oq17"]
+size = Vector3(3.561792, 0.9560547, 1.0927734)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3mqnd"]
+size = Vector3(1, 1, 1.1973877)
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_licdj"]
+viewport_path = NodePath("HalfLife2/SubViewport")
+
+[sub_resource type="BoxMesh" id="BoxMesh_licdj"]
+size = Vector3(0.1, 2, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_licdj"]
+size = Vector3(0.1932129, 2.4051514, 2.5654297)
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_2oq17"]
+viewport_path = NodePath("Game Jam/SubViewport")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mi1dg"]
+size = Vector3(2.9824219, 1, 0.9489746)
+
+[node name="Main" type="Node3D" unique_id=1995398953]
+script = ExtResource("1_dnhof")
+
+[node name="World" type="Node3D" parent="." unique_id=1060319597]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="World" unique_id=1562433981]
+environment = SubResource("Environment_0wfyh")
+
+[node name="Floor" type="StaticBody3D" parent="World" unique_id=1739856906]
+transform = Transform3D(11.01, 0, 0, 0, 11.01, 0, 0, 0, 11.01, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="World/Floor" unique_id=717799422]
+shape = SubResource("WorldBoundaryShape3D_licdj")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="World/Floor" unique_id=977081040]
+transform = Transform3D(6.9730573, 0, 0, 0, 2.4646988, 0, 0, 0, 9.109305, 0.0055898437, -2.1654729e-07, -0.002511429)
+mesh = SubResource("PlaneMesh_licdj")
+surface_material_override/0 = SubResource("StandardMaterial3D_dp3eg")
+
+[node name="GridMap" type="GridMap" parent="World" unique_id=2144763686]
+mesh_library = ExtResource("3_1v6qk")
+cell_size = Vector3(1, 1, 1)
+cell_center_y = false
+data = {
+"cells": PackedInt32Array(65534, 65531, 0, 65534, 65532, 1, 65534, 65533, 655362, 65534, 65534, 1, 65534, 65535, 1, 65534, 0, 1, 65534, 1, 1, 65534, 2, 1, 65534, 65528, 1048576, 65534, 65527, 1, 65534, 65526, 1, 65534, 65525, 1, 65534, 65524, 1, 65534, 65523, 1, 65534, 65522, 1441794, 65533, 65522, 1441793, 65532, 65522, 1441793, 65531, 65522, 1441793, 65530, 65522, 1441793, 65529, 65522, 1441793, 65528, 65522, 1441793, 65527, 65522, 1441793, 65526, 65522, 1441793, 65525, 65522, 1441793, 65535, 65528, 1441793, 0, 65528, 1441793, 1, 65528, 1441793, 65521, 65522, 1048576, 65521, 65521, 655361, 65521, 65520, 655361, 65521, 65519, 655361, 65521, 65518, 655361, 65521, 65517, 655361, 65521, 65516, 655361, 65518, 65522, 655361, 65518, 65521, 1, 65518, 65520, 1, 65518, 65519, 1, 65518, 65518, 1, 65518, 65517, 1, 65518, 65516, 1, 65518, 65515, 1, 65524, 65522, 1441793, 65523, 65522, 1441793, 65522, 65522, 1441793, 65535, 65531, 1441793, 2, 65528, 1441793, 0, 65531, 1048577, 3, 65531, 1, 3, 65530, 1, 3, 65529, 1, 3, 65528, 1441792, 65518, 65523, 655361, 65518, 65524, 655361, 65518, 65526, 655361, 65518, 65527, 655361, 65518, 65528, 655361, 65518, 65525, 655361, 65518, 65529, 655361, 65518, 65530, 655361, 65518, 65531, 655361, 65518, 65532, 655361, 65518, 65533, 1048576, 65519, 65533, 1048577, 65520, 65533, 1048577, 65521, 65533, 1048577, 65522, 65533, 1048577, 65523, 65533, 1048577, 65524, 65533, 1048577, 65525, 65533, 1048577, 65526, 65533, 1048577, 65527, 65533, 1048577, 65528, 65533, 1048577, 65529, 65533, 1048577, 65530, 65533, 1048577, 65531, 65533, 1048577, 65532, 65533, 1048577, 65533, 65533, 1048577, 65521, 65515, 1, 65518, 65514, 1, 65518, 65513, 1, 65518, 65512, 1, 65518, 65511, 0, 65519, 65511, 1441793, 65520, 65511, 1441793, 65521, 65511, 1441793, 65522, 65511, 1441793, 65523, 65511, 1441793, 65524, 65511, 1441793, 65525, 65511, 1441793, 65526, 65511, 1441793, 65527, 65511, 1441793, 65528, 65511, 1441793, 65529, 65511, 1441793, 65530, 65511, 1441793, 65531, 65511, 1441793, 65532, 65511, 1441793, 65533, 65511, 1441793, 65534, 65511, 1441794, 65534, 65512, 655361, 65534, 65513, 655361, 65534, 65514, 655361, 65534, 65515, 655361, 65534, 65516, 655361, 65534, 65517, 655361, 65534, 65518, 655361, 65535, 65522, 1048577, 0, 65522, 1048577, 1, 65522, 1048577, 2, 65522, 1048578, 2, 65521, 1, 2, 65520, 1, 2, 65519, 1, 2, 65518, 1, 2, 65517, 1, 2, 65516, 1, 2, 65515, 1, 2, 65514, 1, 3, 65511, 1441793, 4, 65511, 1441793, 5, 65511, 1441793, 6, 65511, 1441793, 7, 65511, 1441793, 8, 65511, 1441793, 9, 65511, 1441793, 10, 65511, 1441793, 11, 65511, 1441793, 12, 65511, 1441793, 13, 65511, 1441793, 14, 65511, 1441793, 15, 65511, 1441792, 65535, 65511, 1048577, 0, 65511, 1048577, 1, 65511, 1048577, 2, 65511, 1048577, 15, 65523, 1, 15, 65522, 655362, 15, 65521, 655361, 15, 65520, 655361, 15, 65519, 655361, 15, 65518, 655361, 15, 65517, 655361, 15, 65516, 655361, 15, 65515, 655361, 15, 65514, 655361, 15, 65513, 655361, 15, 65512, 655361, 15, 65524, 655361, 15, 65525, 655361, 15, 65526, 655361, 15, 65527, 655361, 15, 65528, 655360, 7, 65528, 1048577, 8, 65528, 1048577, 9, 65528, 1048577, 10, 65528, 1048577, 11, 65528, 1048577, 12, 65528, 1048577, 13, 65528, 1048577, 14, 65528, 1048577, 6, 65528, 0, 6, 65529, 655361, 6, 65530, 655361, 6, 65531, 1048576, 7, 65531, 1048577, 8, 65531, 1048577, 9, 65531, 1048577, 10, 65531, 1048577, 11, 65531, 1048577, 12, 65531, 1048577, 13, 65531, 1048577, 14, 65531, 1048577, 3, 65532, 1, 3, 65533, 1, 3, 65534, 1, 3, 65535, 1, 3, 0, 1, 3, 1, 1, 3, 2, 2, 11, 2, 1441793, 10, 2, 1441793, 9, 2, 1441793, 8, 2, 1441793, 7, 2, 1441793, 6, 2, 1441793, 5, 2, 1441793, 4, 2, 1441793, 13, 6, 1048577, 12, 6, 1048577, 11, 6, 1048577, 10, 6, 1048577, 9, 6, 1048577, 8, 6, 1048577, 7, 6, 1048577, 6, 6, 1048577, 5, 6, 1048577, 4, 6, 1048577, 3, 6, 1048578, 2, 6, 1048577, 1, 6, 1048577, 0, 6, 1048577, 65535, 6, 1048577, 65534, 6, 1048576, 65534, 5, 1, 65534, 4, 1, 65534, 3, 1, 15, 65531, 1441793, 16, 65531, 1441793, 17, 65531, 1441793, 12, 2, 1441793, 13, 2, 1441793, 14, 2, 1441793, 17, 2, 1441793, 18, 65531, 1441793, 19, 65531, 1441792, 19, 65532, 655361, 19, 65533, 655361, 19, 65534, 655361, 19, 65535, 655361, 19, 0, 655361, 19, 1, 655361, 19, 2, 655362, 19, 3, 655361, 19, 4, 655361, 19, 5, 655361, 19, 6, 655360, 18, 6, 1048577, 17, 6, 1048577, 16, 6, 1048577, 15, 6, 1048577, 14, 6, 1048577, 18, 2, 1048577, 65534, 65519, 1, 65521, 65514, 655361, 3, 65522, 1048577, 4, 65522, 1048577, 5, 65522, 1048577, 6, 65522, 1048577, 7, 65522, 1048577, 8, 65522, 1048577, 9, 65522, 1048577, 10, 65522, 1048577, 11, 65522, 1048577, 14, 65522, 1048577, 3, 3, 1)
+}
+metadata/_editor_floor_ = Vector3(0, 0, 0)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="World" unique_id=1913572238]
+transform = Transform3D(0.24574633, -0.83946806, 0.48466703, 2.7805946e-08, 0.49999994, 0.86602545, -0.9693342, -0.21282259, 0.12287314, 0, 7.8106456, 0)
+visible = false
+shadow_enabled = true
+
+[node name="Roof" type="MeshInstance3D" parent="World" unique_id=219632510]
+transform = Transform3D(20.113993, 0, 0, 0, 1, 0, 0, 0, 18.529688, 0.13614088, 3.074132, -7.822201)
+visible = false
+material_override = SubResource("StandardMaterial3D_1v6qk")
+mesh = SubResource("PlaneMesh_licdj")
+
+[node name="Player" parent="." unique_id=1000146956 instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.10023141, 1.0628759, 1.4760946)
+
+[node name="Speech Bubble" parent="." unique_id=1048799684 instance=ExtResource("1_o5qli")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.042712092, 0.8008492, 0.04490161)
+stream = ExtResource("5_j2jfr")
+
+[node name="Barkeeping" type="Node" parent="." unique_id=1494295590]
+
+[node name="Sprites" type="Node" parent="Barkeeping" unique_id=659016972]
+
+[node name="Sprite3D" type="Sprite3D" parent="Barkeeping/Sprites" unique_id=1512170744]
+transform = Transform3D(-2.141858e-08, 0, 0.49, 0, 0.49, 0, -0.49, 0, -2.141858e-08, -9.922645, 1.551884, -9.284328)
+texture_filter = 0
+texture = ExtResource("4_tefeu")
+
+[node name="Sprite3D10" type="Sprite3D" parent="Barkeeping/Sprites" unique_id=1653063152]
+transform = Transform3D(0.345, 0, 1.2507002e-15, 0, 0.345, 0, -1.2507002e-15, 0, 0.345, -3.5440724, 1.4795856, -13.346537)
+texture_filter = 0
+texture = ExtResource("5_muem4")
+
+[node name="Sprite3D11" type="Sprite3D" parent="Barkeeping/Sprites" unique_id=1753032482]
+transform = Transform3D(0.345, 0, 1.2507002e-15, 0, 0.345, 0, -1.2507002e-15, 0, 0.345, -6.339768, 1.4795856, -13.346537)
+texture_filter = 0
+texture = ExtResource("6_dp3eg")
+
+[node name="Sprite3D12" type="Sprite3D" parent="Barkeeping/Sprites" unique_id=740428803]
+transform = Transform3D(0.345, 0, 1.2507002e-15, 0, 0.345, 0, -1.2507002e-15, 0, 0.345, -9.48593, 1.4925442, -13.346537)
+texture_filter = 0
+texture = ExtResource("7_0ld40")
+
+[node name="Sprite3D13" type="Sprite3D" parent="Barkeeping/Sprites" unique_id=1758674076]
+transform = Transform3D(0.345, 0, 1.2507002e-15, 0, 0.345, 0, -1.2507002e-15, 0, 0.345, -12.439326, 1.4925442, -13.346537)
+texture_filter = 0
+texture = ExtResource("8_gqmmt")
+
+[node name="Sprite3D2" type="Sprite3D" parent="Barkeeping/Sprites" unique_id=1150430012]
+transform = Transform3D(-0.49, 0, -4.2837165e-08, 0, 0.49, 0, 4.2837165e-08, 0, -0.49, -10.429495, 1.5518839, -8.765855)
+texture_filter = 0
+texture = ExtResource("4_tefeu")
+
+[node name="Sprite3D3" type="Sprite3D" parent="Barkeeping/Sprites" unique_id=838080650]
+transform = Transform3D(0.575, 0, 0, 0, 0.575, 0, 0, 0, 0.575, -6.8744926, 1.2761052, -4.305634)
+flip_h = true
+texture_filter = 0
+texture = ExtResource("5_tipki")
+
+[node name="Sprite3D4" type="Sprite3D" parent="Barkeeping/Sprites" unique_id=1053035449]
+transform = Transform3D(1.94, 0, 0, 0, 1.94, 0, 0, 0, 1.94, -7.5821776, 1.1109896, -4.305634)
+texture_filter = 0
+texture = ExtResource("10_yc10j")
+
+[node name="Sprite3D6" type="Sprite3D" parent="Barkeeping/Sprites" unique_id=1465763229]
+transform = Transform3D(0.16, 0, 0, 0, 0.16, 0, 0, 0, 0.16, -7.5408816, 1.1614624, -4.28677)
+texture_filter = 0
+texture = ExtResource("11_jscy8")
+
+[node name="Sprite3D8" type="Sprite3D" parent="Barkeeping/Sprites" unique_id=2009048122]
+transform = Transform3D(0.16, 0, 0, 0, 0.16, 0, 0, 0, 0.16, -7.594142, 1.2068564, -4.2669635)
+flip_h = true
+texture_filter = 0
+texture = ExtResource("12_pm3ni")
+
+[node name="Sprite3D7" type="Sprite3D" parent="Barkeeping/Sprites" unique_id=955151784]
+transform = Transform3D(0.12350751, -0.10171477, 0, 0.10171477, 0.12350751, 0, 0, 0, 0.16, -7.618795, 1.1614624, -4.223149)
+texture_filter = 0
+texture = ExtResource("11_jscy8")
+
+[node name="Sprite3D5" type="Sprite3D" parent="Barkeeping/Sprites" unique_id=731036587]
+transform = Transform3D(0.575, 0, 0, 0, 0.575, 0, 0, 0, 0.575, -8.31689, 1.2761052, -4.305634)
+flip_h = true
+texture_filter = 0
+texture = ExtResource("13_y6deb")
+
+[node name="Sprite3D9" type="Sprite3D" parent="Barkeeping/Sprites" unique_id=2035756840]
+transform = Transform3D(0.575, 0, 0, 0, 0.575, 0, 0, 0, 0.575, -9.084871, 1.2761052, -4.305634)
+flip_h = true
+texture_filter = 0
+texture = ExtResource("14_og1vs")
+
+[node name="Sprite3D14" type="Sprite3D" parent="Barkeeping/Sprites" unique_id=540799194]
+transform = Transform3D(0.2674472, 0, 0.2769422, 0, 0.385, 0, -0.2769422, 0, 0.2674472, -9.990835, 1.2305802, -4.005732)
+flip_h = true
+texture_filter = 0
+texture = ExtResource("16_0ld40")
+
+[node name="Sketchfab_Scene" parent="Barkeeping" unique_id=1478447412 instance=ExtResource("5_o6xl0")]
+transform = Transform3D(-0.025, 0, -2.1855695e-09, 0, 0.025, 0, 2.1855695e-09, 0, -0.025, -8.025934, 4.7683716e-07, -4.461991)
+
+[node name="Frame" parent="Barkeeping" unique_id=1765054060 instance=ExtResource("6_tipki")]
+transform = Transform3D(-6.622275e-08, 0, -2.01, 0, 1.14, 0, 1.515, 0, -8.785989e-08, -3.5197883, 1.5035974, -13.370493)
+
+[node name="Frame2" parent="Barkeeping" unique_id=1256169039 instance=ExtResource("6_tipki")]
+transform = Transform3D(-6.622275e-08, 0, -2.01, 0, 1.14, 0, 1.515, 0, -8.785989e-08, -6.323433, 1.5035974, -13.370493)
+
+[node name="Frame3" parent="Barkeeping" unique_id=1593335687 instance=ExtResource("6_tipki")]
+transform = Transform3D(-6.622275e-08, 0, -2.01, 0, 1.14, 0, 1.515, 0, -8.785989e-08, -9.501947, 1.5035974, -13.370493)
+
+[node name="Frame4" parent="Barkeeping" unique_id=1775205823 instance=ExtResource("6_tipki")]
+transform = Transform3D(-6.622275e-08, 0, -2.01, 0, 1.14, 0, 1.515, 0, -8.785989e-08, -12.437392, 1.5035974, -13.370493)
+
+[node name="Pedestal" parent="Barkeeping" unique_id=422851808 instance=ExtResource("7_o6xl0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.966578, 0.05, -8.812477)
+
+[node name="Pedestal2" parent="Barkeeping" unique_id=1110609295 instance=ExtResource("7_o6xl0")]
+transform = Transform3D(0.365, 0, 0, 0, 0.365, 0, 0, 0, 0.365, -6.878234, 1.0024178, -4.2510386)
+
+[node name="Pedestal3" parent="Barkeeping" unique_id=249150570 instance=ExtResource("7_o6xl0")]
+transform = Transform3D(0.365, 0, 0, 0, 0.365, 0, 0, 0, 0.365, -7.576569, 1.0024178, -4.2510386)
+
+[node name="Pedestal4" parent="Barkeeping" unique_id=1569733117 instance=ExtResource("7_o6xl0")]
+transform = Transform3D(0.365, 0, 0, 0, 0.365, 0, 0, 0, 0.365, -8.313433, 1.0024178, -4.2510386)
+
+[node name="Pedestal5" parent="Barkeeping" unique_id=1279135218 instance=ExtResource("7_o6xl0")]
+transform = Transform3D(0.365, 0, 0, 0, 0.365, 0, 0, 0, 0.365, -9.091536, 1.0024178, -4.2510386)
+
+[node name="Pedestal6" parent="Barkeeping" unique_id=836414441 instance=ExtResource("7_o6xl0")]
+transform = Transform3D(0.365, 0, 0, 0, 0.365, 0, 0, 0, 0.365, -9.969415, 1.0024178, -3.9807587)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Barkeeping" unique_id=2067024202]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.2471485, 0.541013, -3.2045093)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Barkeeping/StaticBody3D" unique_id=2131768425]
+transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0.21865845, 0, -0.04638672)
+shape = SubResource("BoxShape3D_j2jfr")
+
+[node name="StaticBody3D4" type="StaticBody3D" parent="Barkeeping" unique_id=727541944]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.488121, 0.541013, -4.1276073)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Barkeeping/StaticBody3D4" unique_id=35759523]
+transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0.4722433, -0.021972656, 0.061597824)
+shape = SubResource("BoxShape3D_2oq17")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="Barkeeping" unique_id=284388422]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.214343, 9.536743e-07, -4.3686047)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Barkeeping/StaticBody3D2" unique_id=816297526]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1.0000001, 0, 0.70710677, 0, 0.70710677, 1.3266773, 0.4812479, 0.5260711)
+shape = SubResource("BoxShape3D_3mqnd")
+
+[node name="StaticBody3D3" type="StaticBody3D" parent="Barkeeping" unique_id=1712057114]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6.6954803, 9.536743e-07, -2.5378814)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Barkeeping/StaticBody3D3" unique_id=2146454585]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1.0000001, 0, 0.70710677, 0, 0.70710677, 1.3266773, 0.4812479, 0.5260711)
+shape = SubResource("BoxShape3D_3mqnd")
+
+[node name="SpeakerBar" parent="Barkeeping" unique_id=1613255356 instance=ExtResource("21_bjg73")]
+transform = Transform3D(0.7064737, 0.31414878, -0.6341967, -0.06445116, 0.920922, 0.3843814, 0.7047985, -0.23068061, 0.67085433, -17.248623, 2.1610422, -2.7386181)
+audio = ExtResource("22_ids8r")
+
+[node name="SpeakerBar2" parent="Barkeeping" unique_id=964484453 instance=ExtResource("21_bjg73")]
+transform = Transform3D(0.88275826, -0.12701753, 0.45233208, -0.06445116, 0.92092186, 0.38438135, -0.46538568, -0.36846924, 0.80476505, -1.7655882, 2.1610427, -2.7533565)
+audio = ExtResource("22_ids8r")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Barkeeping" unique_id=1388334092]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.947752, 1.7586081, -8.79054)
+light_color = Color(0.87256265, 0.7363996, 0.15577012, 1)
+
+[node name="HalfLife2" type="Node" parent="." unique_id=840853592]
+
+[node name="Sprites" type="Node" parent="HalfLife2" unique_id=534190694]
+
+[node name="Sprite3D" type="Sprite3D" parent="HalfLife2/Sprites" unique_id=1795075509]
+transform = Transform3D(-0.5, 0, 4.371139e-08, 0, 0.5, 0, -4.371139e-08, 0, -0.5, -9.925267, 1.3668479, -24.344627)
+texture_filter = 0
+texture = ExtResource("21_y6deb")
+
+[node name="Sprite3D2" type="Sprite3D" parent="HalfLife2/Sprites" unique_id=1401520410]
+transform = Transform3D(-0.68, 0, 1.0267715e-07, 0, 0.68, 0, -1.0267715e-07, 0, -0.68, -5.7808867, 1.3668479, -24.344627)
+texture_filter = 0
+texture = ExtResource("22_og1vs")
+
+[node name="Sprite3D3" type="Sprite3D" parent="HalfLife2/Sprites" unique_id=96591024]
+transform = Transform3D(0.14849243, 0, 0.14849243, 0, 0.21, 0, -0.14849243, 0, 0.14849243, -7.5890336, 1.1218487, -16.609457)
+texture_filter = 0
+texture = ExtResource("23_2wyq8")
+
+[node name="Sprite3D4" type="Sprite3D" parent="HalfLife2/Sprites" unique_id=1452653071]
+transform = Transform3D(0.20999765, 0, 0.0009927973, 0, 0.21000002, 0, -0.0009927973, 0, 0.20999765, -10.721552, 1.2495707, -13.685549)
+flip_h = true
+texture_filter = 0
+texture = SubResource("ViewportTexture_licdj")
+
+[node name="Pedestal" parent="HalfLife2" unique_id=598699832 instance=ExtResource("7_o6xl0")]
+transform = Transform3D(1.4861106, 0, 0, 0, 1, 0, 0, 0, 1.4861106, -8.910336, 0.05, -19.767202)
+
+[node name="Sketchfab_Scene" parent="HalfLife2" unique_id=389088272 instance=ExtResource("20_gqmmt")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -8.80404, 0.3065083, -19.773438)
+
+[node name="SubViewport" type="SubViewport" parent="HalfLife2" unique_id=1573069575]
+size = Vector2i(1920, 1080)
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="HalfLife2/SubViewport" unique_id=1628245624]
+offset_right = 1920.0
+offset_bottom = 1080.0
+stream = ExtResource("24_vxglm")
+autoplay = true
+loop = true
+bus = &"Mute"
+
+[node name="Frame3" parent="HalfLife2" unique_id=1285736918 instance=ExtResource("6_tipki")]
+transform = Transform3D(-6.622275e-08, 0, -2.85, 0, 1.63, 0, 1.515, 0, -1.2457745e-07, -9.926733, 1.3703042, -24.3612)
+
+[node name="Frame4" parent="HalfLife2" unique_id=182855455 instance=ExtResource("6_tipki")]
+transform = Transform3D(-6.622275e-08, 0, -2.85, 0, 1.63, 0, 1.515, 0, -1.2457745e-07, -5.8077173, 1.3703042, -24.3612)
+
+[node name="Frame" parent="HalfLife2" unique_id=231906042 instance=ExtResource("6_tipki")]
+transform = Transform3D(-4.371139e-08, 0, 4.175, 0, 2.435, 0, -1, 0, -1.8249506e-07, -10.719, 1.234, -13.64212)
+
+[node name="Frame2" parent="HalfLife2" unique_id=997516051 instance=ExtResource("6_tipki")]
+transform = Transform3D(-0.70710677, 0, 1.8137289, 0, 2.03, 0, -0.70710677, 0, -1.8137289, -7.576318, 1.1616817, -16.615454)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="HalfLife2" unique_id=824923617]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, -6.903986, 1.013536, -17.160421)
+mesh = SubResource("BoxMesh_licdj")
+surface_material_override/0 = ExtResource("25_fuf3a")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="HalfLife2" unique_id=2109258707]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, -8.148744, 1.013536, -15.93337)
+mesh = SubResource("BoxMesh_licdj")
+surface_material_override/0 = ExtResource("25_fuf3a")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="HalfLife2" unique_id=275462068]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.488532, 0, -16.978981)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="HalfLife2/StaticBody3D" unique_id=1325084894]
+transform = Transform3D(-0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, -0.70710677, -0.040367126, 0.97049236, 0.42215538)
+shape = SubResource("BoxShape3D_licdj")
+debug_color = Color(0, 0.6, 0.69803923, 1)
+
+[node name="Headcrab_reference" parent="HalfLife2" unique_id=1014248520 instance=ExtResource("26_pibwh")]
+transform = Transform3D(0.010084039, 0, 0.01610317, 0, 0.019, 0, -0.01610317, 0, 0.010084039, -3.2880304, 2.8474426e-07, -23.04677)
+
+[node name="Headcrab_reference2" parent="HalfLife2" unique_id=817650199 instance=ExtResource("26_pibwh")]
+transform = Transform3D(-0.009143662, 0, 0.016655132, 0, 0.019000001, 0, -0.016655132, 0, -0.009143662, -3.0723124, 2.8474426e-07, -22.548481)
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="HalfLife2" unique_id=540581053]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.498511, 0.8158982, -14.599853)
+stream = ExtResource("27_ty1g6")
+volume_db = -10.0
+autoplay = true
+max_distance = 2.15
+parameters/looping = true
+
+[node name="SpeakerHL2" parent="HalfLife2" unique_id=750438129 instance=ExtResource("21_bjg73")]
+transform = Transform3D(-0.6205091, -0.47951737, 0.6205091, -0.15684041, 0.85116315, 0.5009218, -0.7683551, 0.21350555, -0.6033621, -1.7356116, 2.0314403, -24.312037)
+audio = ExtResource("31_dnhof")
+
+[node name="SpeakerHL22" parent="HalfLife2" unique_id=1078919158 instance=ExtResource("21_bjg73")]
+transform = Transform3D(-0.9846823, -0.17388435, -0.012844592, -0.15684041, 0.85116315, 0.5009218, -0.07616961, 0.49526337, -0.86539733, -12.344381, 2.2378125, -24.255356)
+audio = ExtResource("31_dnhof")
+
+[node name="SpotLight3D" type="SpotLight3D" parent="HalfLife2" unique_id=27593667]
+transform = Transform3D(0.69904476, 0.12302231, -0.70441604, -0.08682408, 0.9924039, 0.08715574, 0.7097873, 0.00023451447, 0.70441604, -14.366076, 0.57029796, -13.634939)
+light_color = Color(3.85046e-06, 0.4275106, 0.99423736, 1)
+light_energy = 20.0
+spot_range = 6.0903497
+spot_angle = 38.7969
+
+[node name="SpotLight3D2" type="SpotLight3D" parent="HalfLife2" unique_id=1741959164]
+transform = Transform3D(-0.903535, 0.32559586, -0.2785892, -9.590434e-09, 0.650128, 0.75982475, 0.4285144, 0.68652827, -0.5874134, -10.11267, 3.2467203, -22.364384)
+light_energy = 20.0
+spot_range = 5.954114
+spot_attenuation = 1.8
+spot_angle = 15.03
+
+[node name="OmniLight3D" type="OmniLight3D" parent="HalfLife2" unique_id=1516095720]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.651813, 0.2976551, -19.735317)
+light_energy = 0.28
+
+[node name="FireLight" type="OmniLight3D" parent="HalfLife2" unique_id=1051311221]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7127953, 0.18746042, -22.933636)
+light_color = Color(0.9939988, 0.6474519, 0.42492944, 1)
+script = ExtResource("33_augu2")
+
+[node name="FireLight2" type="OmniLight3D" parent="HalfLife2" unique_id=1814870290]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7755458, 0.18746042, -23.52467)
+light_color = Color(0.9019608, 0.08627451, 0.1254902, 1)
+light_energy = 0.3
+script = ExtResource("33_augu2")
+min_energy = 0.1
+max_energy = 0.5
+flicker_speed = 5.0
+
+[node name="SpotLightCustom" parent="HalfLife2" unique_id=165341411 instance=ExtResource("34_tm6hj")]
+transform = Transform3D(-0.79079795, 0.2036012, -0.57722193, 8.24444e-08, -0.943054, -0.33263978, -0.6120773, -0.2630509, 0.74576515, -14.018645, 0.25665784, -13.991259)
+light_color = Color(0, 0.42745098, 0.99607843, 1)
+light_energy = 15.0
+spot_range = 6.0
+spot_angle = 38.0
+
+[node name="Kohmi" type="Node" parent="." unique_id=701975068]
+
+[node name="Sprites" type="Node" parent="Kohmi" unique_id=645802958]
+
+[node name="Sprite3D" type="Sprite3D" parent="Kohmi/Sprites" unique_id=828689228]
+transform = Transform3D(0.56, 0, 0, 0, 0.56, 0, 0, 0, 0.56, 7.63357, 1.2838922, -13.658853)
+texture = ExtResource("27_c6pm6")
+
+[node name="Sprite3D2" type="Sprite3D" parent="Kohmi/Sprites" unique_id=531883269]
+transform = Transform3D(0.58, 0, 0, 0, 0.58, 0, 0, 0, 0.58, 10.067101, 1.2838922, -13.658853)
+texture = ExtResource("28_5he1u")
+
+[node name="Sprite3D4" type="Sprite3D" parent="Kohmi/Sprites" unique_id=788234422]
+transform = Transform3D(0.58000004, 0, 0, 0, 0.58000004, 0, 0, 0, 0.58000004, 5.874203, 1.2838922, -24.33348)
+texture = ExtResource("29_5poiv")
+
+[node name="Sprite3D5" type="Sprite3D" parent="Kohmi/Sprites" unique_id=1890854284]
+transform = Transform3D(0.58000004, 0, 0, 0, 0.58000004, 0, 0, 0, 0.58000004, 9.446047, 1.2838922, -24.335743)
+texture = ExtResource("30_2cjbq")
+
+[node name="Sprite3D6" type="Sprite3D" parent="Kohmi/Sprites" unique_id=2137515876]
+transform = Transform3D(0.58000004, 0, 0, 0, 0.58000004, 0, 0, 0, 0.58000004, 12.981156, 1.2838922, -24.329205)
+texture = ExtResource("31_chjal")
+
+[node name="Sprite3D7" type="Sprite3D" parent="Kohmi/Sprites" unique_id=1613717530]
+transform = Transform3D(-2.5352607e-08, 0, -0.58000004, 0, 0.58000004, 0, 0.58000004, 0, -2.5352607e-08, 15.364703, 1.2838922, -20.994774)
+texture = ExtResource("32_cjqg0")
+
+[node name="Sprite3D8" type="Sprite3D" parent="Kohmi/Sprites" unique_id=970570714]
+transform = Transform3D(-1.5954656e-08, 0, -0.365, 0, 0.365, 0, 0.365, 0, -1.5954656e-08, 15.364703, 1.2838922, -16.547878)
+texture = ExtResource("33_vchkt")
+
+[node name="Sprite3D3" type="Sprite3D" parent="Kohmi/Sprites" unique_id=695880081]
+transform = Transform3D(0.551, 0, 0, 0, 0.551, 0, 0, 0, 0.551, 5.118965, 1.2838922, -13.658853)
+texture = ExtResource("34_txyw0")
+
+[node name="Sprite3D9" type="Sprite3D" parent="Kohmi/Sprites" unique_id=224368102]
+transform = Transform3D(-2.4084976e-08, 0, -0.551, 0, 0.551, 0, 0.551, 0, -2.4084976e-08, 2.6641436, 1.2838922, -16.07948)
+texture = ExtResource("35_vc5cj")
+
+[node name="Sprite3D10" type="Sprite3D" parent="Kohmi/Sprites" unique_id=20977824]
+transform = Transform3D(-3.5668492e-08, 0, -0.816, 0, 0.816, 0, 0.816, 0, -3.5668492e-08, 2.6666389, 1.2838922, -18.542511)
+texture = ExtResource("36_nvyfr")
+
+[node name="Frame" parent="Kohmi" unique_id=238454120 instance=ExtResource("6_tipki")]
+transform = Transform3D(-6.6659865e-08, 0, 1.62, 0, 2.045, 0, -1.525, 0, -7.081245e-08, 10.065667, 1.3051478, -13.651614)
+
+[node name="Frame2" parent="Kohmi" unique_id=1508604666 instance=ExtResource("6_tipki")]
+transform = Transform3D(-6.6659865e-08, 0, 1.805, 0, 2.045, 0, -1.525, 0, -7.8899056e-08, 7.618062, 1.3051478, -13.651614)
+
+[node name="Frame3" parent="Kohmi" unique_id=1431693823 instance=ExtResource("6_tipki")]
+transform = Transform3D(-6.6659865e-08, 0, 1.805, 0, 2.045, 0, -1.525, 0, -7.8899056e-08, 5.137451, 1.3051478, -13.651614)
+
+[node name="Frame4" parent="Kohmi" unique_id=1783074020 instance=ExtResource("6_tipki")]
+transform = Transform3D(1.525, 0, -9.155519e-15, 0, 2.135, 0, 7.105428e-15, 0, 1.965, 2.638, 1.305, -18.538)
+
+[node name="Frame6" parent="Kohmi" unique_id=636514105 instance=ExtResource("6_tipki")]
+transform = Transform3D(-6.6659865e-08, 0, -3.342, 0, 1.904, 0, 1.525, 0, -1.4608347e-07, 5.867, 1.2854356, -24.352)
+
+[node name="Frame7" parent="Kohmi" unique_id=2032968249 instance=ExtResource("6_tipki")]
+transform = Transform3D(-6.6659865e-08, 0, -3.342, 0, 1.904, 0, 1.525, 0, -1.4608347e-07, 9.460131, 1.2854356, -24.352)
+
+[node name="Frame8" parent="Kohmi" unique_id=2086555370 instance=ExtResource("6_tipki")]
+transform = Transform3D(-6.6659865e-08, 0, -3.342, 0, 1.904, 0, 1.525, 0, -1.4608347e-07, 12.980108, 1.2854356, -24.352)
+
+[node name="Frame9" parent="Kohmi" unique_id=1261155817 instance=ExtResource("6_tipki")]
+transform = Transform3D(-1.5250002, 0, 2.9216696e-07, 0, 1.9040003, 0, -1.3331976e-07, 0, -3.3420005, 15.387017, 1.2854356, -21.02041)
+
+[node name="Frame10" parent="Kohmi" unique_id=1855637432 instance=ExtResource("6_tipki")]
+transform = Transform3D(-1.5250002, 0, 2.9216696e-07, 0, 1.9040003, 0, -1.3331976e-07, 0, -3.3420005, 15.387017, 1.2854356, -16.582039)
+
+[node name="Frame5" parent="Kohmi" unique_id=623804150 instance=ExtResource("6_tipki")]
+transform = Transform3D(1.525, 0, -8.969147e-15, 0, 2.135, 0, 7.105428e-15, 0, 1.925, 2.638, 1.305, -16.071817)
+
+[node name="Pedestal" parent="Kohmi" unique_id=538063100 instance=ExtResource("7_o6xl0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.246336, 0.049999524, -17.006971)
+
+[node name="Kohmi_robot" parent="Kohmi" unique_id=526975638 instance=ExtResource("37_ty1g6")]
+transform = Transform3D(0.22591153, 0, -0.14786477, 0, 0.27, 0, 0.14786477, 0, 0.22591153, 7.291407, 0.3861122, -17.045807)
+
+[node name="SpeakerKohmi" parent="Kohmi" unique_id=666508838 instance=ExtResource("21_bjg73")]
+transform = Transform3D(-0.74334913, -0.21836156, 0.632258, 0.06667571, 0.91631955, 0.3948582, -0.6655722, 0.33567378, -0.6665859, 15.248459, 2.059245, -24.266579)
+audio = ExtResource("43_1v6qk")
+
+[node name="SpeakerKohmi2" parent="Kohmi" unique_id=1582926040 instance=ExtResource("21_bjg73")]
+transform = Transform3D(0.76993746, 0.20445612, -0.60447824, 0.066675745, 0.91631967, 0.3948583, 0.6346264, -0.34432033, 0.69187653, 2.6926465, 2.059245, -13.804368)
+audio = ExtResource("43_1v6qk")
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Kohmi" unique_id=709104090]
+transform = Transform3D(0.296055, -0.93612427, 0.18979684, 0.5064272, 0.32231355, 0.7997785, -0.809866, -0.1406602, 0.5695013, 11.301895, 2.3598716, -13.932172)
+visible = false
+light_color = Color(0.36862746, 0.53333336, 0.9647059, 1)
+light_energy = 15.0
+spot_range = 6.6145678
+spot_angle = 36.4519
+
+[node name="SpotLight3D2" type="SpotLight3D" parent="Kohmi" unique_id=422775563]
+transform = Transform3D(0.5802163, 0.37658444, -0.7221727, -0.12034893, 0.9165945, 0.38127562, 0.8055218, -0.13430956, 0.5771445, 3.0801392, 2.3598716, -14.100992)
+visible = false
+light_color = Color(0.9254902, 0.09411765, 0.050980393, 1)
+light_energy = 15.0
+spot_range = 7.134567
+spot_angle = 30.255083
+
+[node name="SpotLightCustom" parent="Kohmi" unique_id=1407850799 instance=ExtResource("34_tm6hj")]
+transform = Transform3D(0.752107, -0.35501528, 0.555247, 0, 0.84250754, 0.53868467, -0.659041, -0.40514854, 0.63365585, 11.30372, 2.6219969, -13.907316)
+light_color = Color(0.36862746, 0.53333336, 0.9647059, 1)
+light_energy = 15.0
+spot_range = 6.6
+spot_angle = 36.0
+
+[node name="SpotLightCustom2" parent="Kohmi" unique_id=798034125 instance=ExtResource("34_tm6hj")]
+transform = Transform3D(0.7344892, 0.36556238, -0.5717427, 4.205549e-08, 0.8425074, 0.5386846, 0.6786203, -0.3956581, 0.61881256, 2.9943502, 2.6219966, -14.048446)
+light_color = Color(0.9254902, 0.09411765, 0.050980393, 1)
+light_energy = 15.0
+spot_range = 6.6
+spot_angle = 36.0
+
+[node name="Game Design" type="Node" parent="." unique_id=1645752280]
+
+[node name="Sprites" type="Node" parent="Game Design" unique_id=1045428173]
+
+[node name="Sprite3D" type="Sprite3D" parent="Game Design/Sprites" unique_id=310335365]
+transform = Transform3D(-0.91, 0, -1.3740619e-07, 0, 0.91, 0, 1.3740619e-07, 0, -0.91, 10.62164, 1.2243826, -7.6686816)
+texture_filter = 0
+texture = ExtResource("38_vc5cj")
+
+[node name="Sprite3D3" type="Sprite3D" parent="Game Design/Sprites" unique_id=927468560]
+transform = Transform3D(-0.255, 0, -3.8503927e-08, 0, 0.255, 0, 3.8503927e-08, 0, -0.255, 3.010726, 1.2243961, -7.648042)
+texture_filter = 0
+texture = ExtResource("39_nvyfr")
+
+[node name="Sprite3D5" type="Sprite3D" parent="Game Design/Sprites" unique_id=158098935]
+transform = Transform3D(-0.057763286, 0, 0.08162967, 0, 0.1, 0, -0.08162967, 0, -0.057763286, 1.0454061, 1.2243961, -9.243871)
+texture_filter = 0
+texture = ExtResource("40_ty1g6")
+
+[node name="Sprite3D2" type="Sprite3D" parent="Game Design/Sprites" unique_id=953411902]
+transform = Transform3D(0.74, 0, 0, 0, 0.74, 0, 0, 0, 0.74, 8.080506, 1.3121612, -13.287027)
+texture_filter = 0
+texture = ExtResource("41_j2jfr")
+
+[node name="Sprite3D4" type="Sprite3D" parent="Game Design/Sprites" unique_id=722427850]
+transform = Transform3D(0.34, 0, 0, 0, 0.34, 0, 0, 0, 0.34, 2.418002, 1.3121612, -13.250024)
+texture_filter = 0
+texture = ExtResource("42_bjg73")
+
+[node name="Node3D" type="Node3D" parent="Game Design" unique_id=33414282]
+transform = Transform3D(-0.18449159, 0, -0.9828341, 0, 1, 0, 0.9828341, 0, -0.18449159, 1.2263011, 0, -9.477661)
+
+[node name="Frame2" parent="Game Design/Node3D" unique_id=1250842433 instance=ExtResource("6_tipki")]
+transform = Transform3D(-0.70710677, 0, 1.8137289, 0, 1.535, 0, -0.70710677, 0, -1.8137289, 0.29568577, 1.2020963, 0.15790838)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Game Design/Node3D" unique_id=1819207856]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 0.96801794, 1.0135355, -0.3870592)
+mesh = SubResource("BoxMesh_licdj")
+surface_material_override/0 = ExtResource("25_fuf3a")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Game Design/Node3D" unique_id=144791591]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, -0.27673972, 1.0135355, 0.8399925)
+mesh = SubResource("BoxMesh_licdj")
+surface_material_override/0 = ExtResource("25_fuf3a")
+
+[node name="Frame" parent="Game Design" unique_id=1670831439 instance=ExtResource("6_tipki")]
+transform = Transform3D(-4.371139e-08, 0, 3.14, 0, 2.38, 0, -1, 0, -1.3725376e-07, 10.613592, 1.2246866, -7.636608)
+
+[node name="Frame4" parent="Game Design" unique_id=1143664200 instance=ExtResource("6_tipki")]
+transform = Transform3D(-4.371139e-08, 0, 0.895, 0, 1.52, 0, -1, 0, -3.912169e-08, 3.018, 1.22, -7.637)
+
+[node name="Frame2" parent="Game Design" unique_id=814507165 instance=ExtResource("6_tipki")]
+transform = Transform3D(7.54979e-08, 0, -3.965, 0, 2.38, 0, 1, 0, 2.9934918e-07, 8.0676565, 1.2646348, -13.307102)
+
+[node name="Frame3" parent="Game Design" unique_id=118431161 instance=ExtResource("6_tipki")]
+transform = Transform3D(7.54979e-08, 0, -5.51, 0, 1.9, 0, 1, 0, 4.1599344e-07, 2.4147136, 1.3073853, -13.307102)
+
+[node name="SpeakerGD" parent="Game Design" unique_id=57716872 instance=ExtResource("21_bjg73")]
+transform = Transform3D(-0.6346263, 0.3443203, -0.6918765, 0.06667574, 0.91631943, 0.3948583, 0.7699376, 0.20445612, -0.6044782, -1.2305346, 2.059245, -13.255569)
+audio = ExtResource("50_1v6qk")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Game Design" unique_id=1264223997]
+transform = Transform3D(0.9990346, 0, 0.043930147, 0, 1, 0, -0.043930147, 0, 0.9990346, 0.9443629, 2.3841858e-07, -9.580021)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Game Design/StaticBody3D" unique_id=1078242358]
+transform = Transform3D(-0.856916, 0, -0.51545596, 0, 1, 0, 0.51545596, 0, -0.856916, -0.0014301538, 0.97049236, 0.3920412)
+shape = SubResource("BoxShape3D_licdj")
+debug_color = Color(0, 0.6, 0.69803923, 1)
+
+[node name="Neon Light" parent="Game Design" unique_id=724810367 instance=ExtResource("4_kf5aa")]
+transform = Transform3D(-5.9604645e-08, 1, 4.3711385e-08, 8.742278e-08, -4.371138e-08, 1, 1, 5.960465e-08, -8.742278e-08, 10.944354, 3.006362, -10.522682)
+
+[node name="Neon Light2" parent="Game Design" unique_id=2055561225 instance=ExtResource("4_kf5aa")]
+transform = Transform3D(-5.9604645e-08, 1, 4.3711385e-08, 8.742278e-08, -4.371138e-08, 1, 1, 5.960465e-08, -8.742278e-08, 4.9948263, 3.006362, -10.522682)
+
+[node name="Game Jam" type="Node" parent="." unique_id=1793738316]
+
+[node name="Sprites" type="Node" parent="Game Jam" unique_id=78097208]
+
+[node name="Sprite3D" type="Sprite3D" parent="Game Jam/Sprites" unique_id=1934024035]
+transform = Transform3D(0.85, 0, 0, 0, 0.85, 0, 0, 0, 0.85, 6.597215, 1.2649988, 2.3661025)
+texture_filter = 0
+texture = ExtResource("43_bu4jf")
+
+[node name="Sprite3D4" type="Sprite3D" parent="Game Jam/Sprites" unique_id=313923152]
+transform = Transform3D(0.22, 0, 0, 0, 0.22, 0, 0, 0, 0.22, 10.696317, 1.2649988, 2.369664)
+texture_filter = 0
+texture = ExtResource("44_o7ddy")
+
+[node name="Sprite3D5" type="Sprite3D" parent="Game Jam/Sprites" unique_id=425776135]
+transform = Transform3D(0.28, 0, 0, 0, 0.28, 0, 0, 0, 0.28, 12.763109, 1.2649988, 2.3604932)
+texture_filter = 0
+texture = ExtResource("45_0loja")
+
+[node name="Sprite3D2" type="Sprite3D" parent="Game Jam/Sprites" unique_id=1146659301]
+transform = Transform3D(0.665, 0, 0, 0, 0.665, 0, 0, 0, 0.665, 10.82922, 1.2126147, -4.3794947)
+flip_h = true
+texture_filter = 0
+texture = ExtResource("46_ids8r")
+
+[node name="Sprite3D3" type="Sprite3D" parent="Game Jam/Sprites" unique_id=517892568]
+transform = Transform3D(0.0051875487, 0, 0.2099359, 0, 0.21, 0, -0.2099359, 0, 0.0051875487, 16.921799, 1.2126147, -1.2752146)
+flip_h = true
+texture_filter = 0
+texture = SubResource("ViewportTexture_2oq17")
+
+[node name="Frame" parent="Game Jam/Sprites" unique_id=1934599244 instance=ExtResource("6_tipki")]
+transform = Transform3D(-4.371139e-08, 0, 0.92, 0, 0.93, 0, -1, 0, -4.0214477e-08, 12.759238, 1.2613522, 2.3772488)
+
+[node name="Frame2" parent="Game Jam/Sprites" unique_id=121365347 instance=ExtResource("6_tipki")]
+transform = Transform3D(-4.371139e-08, 0, 0.805, 0, 0.92, 0, -1, 0, -3.5187668e-08, 10.697928, 1.2613522, 2.3772488)
+
+[node name="Frame3" parent="Game Jam/Sprites" unique_id=1802039530 instance=ExtResource("6_tipki")]
+transform = Transform3D(-4.371139e-08, 0, 3.77, 0, 2.1, 0, -1, 0, -1.6479193e-07, 6.5829716, 1.2613522, 2.3772488)
+
+[node name="Frame4" parent="Game Jam/Sprites" unique_id=2125820723 instance=ExtResource("6_tipki")]
+transform = Transform3D(1.3113414e-07, 0, -3.7699995, 0, 2.0999997, 0, 0.99999994, 0, 4.9437574e-07, 10.814382, 1.2362764, -4.3931413)
+
+[node name="Node3D" type="Node3D" parent="Game Jam" unique_id=1721010610]
+transform = Transform3D(0.7225749, 0, 0.69129264, 0, 1, 0, -0.69129264, 0, 0.7225749, 16.621178, 0, -1.2069664)
+
+[node name="Frame2" parent="Game Jam/Node3D" unique_id=10483525 instance=ExtResource("6_tipki")]
+transform = Transform3D(-0.70710677, 0, 1.8137289, 0, 1.535, 0, -0.70710677, 0, -1.8137289, 0.29568577, 1.2020963, 0.15790838)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Game Jam/Node3D" unique_id=66997160]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 0.96801794, 1.0135355, -0.3870592)
+mesh = SubResource("BoxMesh_licdj")
+surface_material_override/0 = ExtResource("25_fuf3a")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Game Jam/Node3D" unique_id=1335936520]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, -0.27673972, 1.0135355, 0.8399925)
+mesh = SubResource("BoxMesh_licdj")
+surface_material_override/0 = ExtResource("25_fuf3a")
+
+[node name="SubViewport" type="SubViewport" parent="Game Jam" unique_id=421198776]
+size = Vector2i(1152, 648)
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="Game Jam/SubViewport" unique_id=1125493676]
+offset_right = 40.0
+offset_bottom = 40.0
+stream = ExtResource("47_dnhof")
+volume_db = -10.0
+autoplay = true
+loop = true
+bus = &"Mute"
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Game Jam" unique_id=2032124762]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.8083, 0.8158982, -1.0815368)
+stream = ExtResource("49_j2jfr")
+volume_db = -15.0
+autoplay = true
+max_distance = 11.5
+parameters/looping = true
+
+[node name="SpeakerGJ" parent="Game Jam" unique_id=1621337336 instance=ExtResource("21_bjg73")]
+transform = Transform3D(0.7699376, 0.20445614, -0.60447836, 0.066675715, 0.9163198, 0.39485833, 0.6346265, -0.34432027, 0.69187665, 3.7544963, 2.059245, 2.2248006)
+audio = ExtResource("55_augu2")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Game Jam" unique_id=1287257025]
+transform = Transform3D(0.8501332, 0, -0.52656776, 0, 1, 0, 0.52656776, 0, 0.8501332, 17.22097, 2.3841858e-07, -1.6115407)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Game Jam/StaticBody3D" unique_id=813084308]
+transform = Transform3D(-0.856916, 0, -0.51545596, 0, 1, 0, 0.51545596, 0, -0.856916, -0.0014301538, 0.97049236, 0.3920412)
+shape = SubResource("BoxShape3D_licdj")
+debug_color = Color(0, 0.6, 0.69803923, 1)
+
+[node name="AudioTrigger" type="Node" parent="." unique_id=1058868465]
+
+[node name="TriggerBarkeeping" type="Area3D" parent="AudioTrigger" unique_id=2003835894]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7676959, 0, -3.3547182)
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="AudioTrigger/TriggerBarkeeping" unique_id=1057941706]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.49936914, 0)
+shape = SubResource("BoxShape3D_mi1dg")
+
+[node name="TriggerHL2" type="Area3D" parent="AudioTrigger" unique_id=1493431711]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.986851, 9.536743e-07, -18.702305)
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="AudioTrigger/TriggerHL2" unique_id=1545854736]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.49936914, 0)
+shape = SubResource("BoxShape3D_mi1dg")
+
+[node name="TriggerKohmi" type="Area3D" parent="AudioTrigger" unique_id=43340452]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.27459335, 9.536743e-07, -18.702305)
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="AudioTrigger/TriggerKohmi" unique_id=1687973152]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.49936914, 0)
+shape = SubResource("BoxShape3D_mi1dg")
+
+[node name="TriggerGameDesign" type="Area3D" parent="AudioTrigger" unique_id=1446664078]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.917021, 9.536743e-07, -13.447749)
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="AudioTrigger/TriggerGameDesign" unique_id=895452023]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.49936914, 0)
+shape = SubResource("BoxShape3D_mi1dg")
+
+[node name="TriggerGameJam" type="Area3D" parent="AudioTrigger" unique_id=657989738]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.172325, 9.536743e-07, -4.708776)
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="AudioTrigger/TriggerGameJam" unique_id=470136316]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.49936914, 0)
+shape = SubResource("BoxShape3D_mi1dg")
+
+[node name="TriggerEnd" type="Area3D" parent="AudioTrigger" unique_id=1244191479]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.956993, 9.536743e-07, 3.7114692)
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="AudioTrigger/TriggerEnd" unique_id=421917769]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.49936914, -0.77374697)
+shape = SubResource("BoxShape3D_mi1dg")
+
+[node name="SpotLightCustom" parent="." unique_id=96067614 instance=ExtResource("34_tm6hj")]
+transform = Transform3D(-0.48355103, -4.2273374e-08, -0.8753162, 8.742278e-08, -1, 3.5527137e-15, -0.8753162, -7.652257e-08, 0.48355103, 3.7130768, 0.11654711, 1.91844)
+light_color = Color(0.2863767, 0.6367695, 0.24625385, 1)
+spot_range = 6.2051015
+spot_angle = 30.021217
+
+[node name="SpotLightCustom2" parent="." unique_id=1756954612 instance=ExtResource("34_tm6hj")]
+transform = Transform3D(-0.7528361, -0.48296306, 0.4471962, -0.24572372, 0.83651626, 0.4897554, -0.6106206, 0.25881892, -0.7484352, 14.629088, 2.655243, -3.5860698)
+light_color = Color(0.2863767, 0.6367695, 0.24625385, 1)
+spot_range = 8.457598
+spot_angle = 30.021217
+
+[connection signal="body_entered" from="AudioTrigger/TriggerBarkeeping" to="." method="_on_trigger_barkeeping_body_entered"]
+[connection signal="body_entered" from="AudioTrigger/TriggerHL2" to="." method="_on_trigger_hl_2_body_entered"]
+[connection signal="body_entered" from="AudioTrigger/TriggerKohmi" to="." method="_on_trigger_kohmi_body_entered"]
+[connection signal="body_entered" from="AudioTrigger/TriggerGameDesign" to="." method="_on_trigger_game_design_body_entered"]
+[connection signal="body_entered" from="AudioTrigger/TriggerGameJam" to="." method="_on_trigger_game_jam_body_entered"]
+[connection signal="body_entered" from="AudioTrigger/TriggerEnd" to="." method="_on_trigger_end_body_entered"]
+
+[editable path="Barkeeping/Sketchfab_Scene"]

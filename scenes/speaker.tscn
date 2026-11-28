@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://g0yk4al2o65e"]
+
+[ext_resource type="Script" uid="uid://d3imbdfr0csaa" path="res://scripts/speaker.gd" id="1_6jdiy"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6jdiy"]
+albedo_color = Color(0, 0, 0, 1)
+roughness = 0.52
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_licdj"]
+top_radius = 0.15
+bottom_radius = 0.05
+height = 0.2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e1qhi"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_ckfsx"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.2
+
+[node name="Speaker" type="AudioStreamPlayer3D" unique_id=1061398064]
+volume_db = -80.0
+emission_angle_enabled = true
+emission_angle_degrees = 40.0
+script = ExtResource("1_6jdiy")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1239389763]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_6jdiy")
+mesh = SubResource("CylinderMesh_licdj")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=565269832]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0.13851647)
+material_override = SubResource("StandardMaterial3D_e1qhi")
+mesh = SubResource("CylinderMesh_ckfsx")
