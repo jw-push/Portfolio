@@ -21,6 +21,7 @@ height = 0.2
 
 [node name="Speaker" type="AudioStreamPlayer3D" unique_id=1061398064]
 volume_db = -80.0
+bus = &"BG Music"
 emission_angle_enabled = true
 emission_angle_degrees = 40.0
 script = ExtResource("1_6jdiy")

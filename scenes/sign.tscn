@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://crnfaa0hkmb7s"]
+
+[ext_resource type="Script" uid="uid://exwppfrdmq7y" path="res://scripts/sign.gd" id="1_shbub"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mi1dg"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_shbub"]
+size = Vector3(1.1, 0.25, 0.03)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2oq17"]
+albedo_color = Color(4.165, 4.165, 4.165, 1)
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 0.5
+
+[sub_resource type="TextMesh" id="TextMesh_licdj"]
+text = "test"
+
+[node name="Sign" type="MeshInstance3D" unique_id=517379231]
+material_override = SubResource("StandardMaterial3D_mi1dg")
+mesh = SubResource("BoxMesh_shbub")
+script = ExtResource("1_shbub")
+
+[node name="Label3D" type="Label3D" parent="." unique_id=550017249]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.0033051372)
+visible = false
+pixel_size = 0.001
+text = "test"
+font_size = 153
+
+[node name="TextMesh" type="MeshInstance3D" parent="." unique_id=2046760077]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.008613318)
+material_override = SubResource("StandardMaterial3D_2oq17")
+mesh = SubResource("TextMesh_licdj")

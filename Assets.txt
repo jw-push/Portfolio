@@ -4,6 +4,7 @@ Models:
 	Floor texture: https://polyhaven.com/a/herringbone_parquet
 	Headcrab: https://sketchfab.com/3d-models/headcrab-classic-ec9f938b732a48e0b64cec197328e38b
 	Barrels: Half Life 2
+	Lantern: https://www.cgtrader.com/free-3d-models/exterior/exterior-public/hand-painted-stylized-lantern
 Musik: 
 	Bar: https://www.youtube.com/watch?v=_4-pwb99mMU
 	HalfLife2: https://www.youtube.com/watch?v=1KBP6qPtV6Q

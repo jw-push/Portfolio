@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://ldld4u0yqpat" path="res://icon.svg" id="1_a8ruc"]
 [ext_resource type="Script" uid="uid://3q6amu5vbir" path="res://scripts/speech_bubble.gd" id="1_x4eeu"]
 [ext_resource type="AudioStream" uid="uid://uupoelt81yw3" path="res://audio/Fast Zombie Scream.mp3" id="3_e1pub"]
+[ext_resource type="PackedScene" uid="uid://bkkdoyiiu4of1" path="res://models/Sprechblase smooth.glb" id="4_a8jen"]
 
 [sub_resource type="Animation" id="Animation_x4eeu"]
 resource_name = "Idle"
@@ -62,10 +63,22 @@ libraries/ = SubResource("AnimationLibrary_a8jen")
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=837093012]
 stream = ExtResource("3_e1pub")
 volume_db = -20.0
+bus = &"Speech Bubble"
 
 [node name="Rig" type="Node3D" parent="." unique_id=2034097203]
 
+[node name="SpotLight3D" type="SpotLight3D" parent="Rig" unique_id=1070780847]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.25501892)
+spot_range = 0.376
+spot_angle = 54.33
+
+[node name="SpotLight3D2" type="SpotLight3D" parent="Rig" unique_id=422309442]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, -0.25675437)
+spot_range = 0.376
+spot_angle = 54.33
+
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Rig" unique_id=1072457070]
+visible = false
 mesh = SubResource("BoxMesh_2oq17")
 surface_material_override/0 = SubResource("StandardMaterial3D_mi1dg")
 
@@ -75,4 +88,10 @@ collision_layer = 4
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Rig/StaticBody3D" unique_id=854639271]
 shape = SubResource("BoxShape3D_licdj")
 
+[node name="Sprechblase smooth" parent="Rig" unique_id=564573687 instance=ExtResource("4_a8jen")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+
+[node name="Cooldown" type="Timer" parent="." unique_id=1421463557]
+
 [connection signal="finished" from="AudioStreamPlayer" to="." method="_on_audio_stream_player_finished"]
+[connection signal="timeout" from="Cooldown" to="." method="_on_cooldown_timeout"]

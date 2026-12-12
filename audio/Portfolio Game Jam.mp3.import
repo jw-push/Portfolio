@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ci6wv6wx3jqbr"
+path="res://.godot/imported/Portfolio Game Jam.mp3-87f848106c857ce41379e2132976165d.mp3str"
+
+[deps]
+
+source_file="res://audio/Portfolio Game Jam.mp3"
+dest_files=["res://.godot/imported/Portfolio Game Jam.mp3-87f848106c857ce41379e2132976165d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

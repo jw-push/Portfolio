@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://deeeqxwhs6xuk"
+path="res://.godot/imported/Portfolio Game Design.mp3-a5d24b640c1167f9d99c4ed44159ef14.mp3str"
+
+[deps]
+
+source_file="res://audio/Portfolio Game Design.mp3"
+dest_files=["res://.godot/imported/Portfolio Game Design.mp3-a5d24b640c1167f9d99c4ed44159ef14.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

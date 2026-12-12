@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b7ktmlhcgkeyu"
+path="res://.godot/imported/Portfolio Barkeeper.mp3-6955f89328b5e5a1319cabba33fba019.mp3str"
+
+[deps]
+
+source_file="res://audio/Portfolio Barkeeper.mp3"
+dest_files=["res://.godot/imported/Portfolio Barkeeper.mp3-6955f89328b5e5a1319cabba33fba019.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

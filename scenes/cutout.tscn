@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://5ktkxwbqdk1m"]
+
+[ext_resource type="Texture2D" uid="uid://2xgubiwo8hj2" path="res://img/Daumen hoch.png" id="1_374w1"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_licdj"]
+size = Vector3(0.5, 0.02, 0.7)
+
+[sub_resource type="BoxMesh" id="BoxMesh_p8f74"]
+size = Vector3(1.8, 0.02, 0.7)
+
+[node name="Cutout" type="Node3D" unique_id=1946948881]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=693324513]
+mesh = SubResource("BoxMesh_licdj")
+
+[node name="Node3D" type="Node3D" parent="." unique_id=2051806371]
+transform = Transform3D(0.9788043, -0.20479798, 0, 0.20479798, 0.9788043, 0, 0, 0, 1, 0.37980962, 0.09659138, 0)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Node3D" unique_id=142923187]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -0.1500149, 0.8226903, 0)
+mesh = SubResource("BoxMesh_p8f74")
+
+[node name="Sprite3D" type="Sprite3D" parent="Node3D" unique_id=415332562]
+transform = Transform3D(-7.212379e-09, 0, 0.165, 0, 0.165, 0, -0.165, 0, -7.212379e-09, -0.13985363, 0.8083758, 0)
+shaded = true
+texture = ExtResource("1_374w1")

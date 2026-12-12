@@ -7,13 +7,13 @@
 [ext_resource type="MeshLibrary" uid="uid://c484tnjjg3nc0" path="res://models/wall_library-17.tres" id="3_1v6qk"]
 [ext_resource type="PackedScene" uid="uid://dbehlgms8be60" path="res://scenes/neon_light.tscn" id="4_kf5aa"]
 [ext_resource type="Texture2D" uid="uid://buxynulvlo53y" path="res://img/Baarkeeping.png" id="4_tefeu"]
-[ext_resource type="AudioStream" uid="uid://uupoelt81yw3" path="res://audio/Fast Zombie Scream.mp3" id="5_j2jfr"]
 [ext_resource type="Texture2D" uid="uid://cfe3di48jy287" path="res://img/Baarkeeping_2.png" id="5_muem4"]
 [ext_resource type="PackedScene" uid="uid://biov5vxi7p4ti" path="res://models/wooden_bar/scene.gltf" id="5_o6xl0"]
 [ext_resource type="Texture2D" uid="uid://dfqx4vp63w7s4" path="res://img/angostura-bitters_pixel.png" id="5_tipki"]
 [ext_resource type="Texture2D" uid="uid://clpuchapn3fth" path="res://img/Baarkeeping_3.png" id="6_dp3eg"]
 [ext_resource type="PackedScene" uid="uid://gfggawsfoyxp" path="res://scenes/frame.tscn" id="6_tipki"]
 [ext_resource type="Texture2D" uid="uid://d1wu82y8avrb7" path="res://img/Baarkeeping_4.png" id="7_0ld40"]
+[ext_resource type="AudioStream" uid="uid://dqjvx3dl88b7e" path="res://audio/Portfolio Intro.mp3" id="7_1epgm"]
 [ext_resource type="PackedScene" uid="uid://bml6bp3wxkosm" path="res://scenes/pedestal.tscn" id="7_o6xl0"]
 [ext_resource type="Texture2D" uid="uid://cl27wqmbdmyng" path="res://img/Baarkeeping_5.png" id="8_gqmmt"]
 [ext_resource type="Texture2D" uid="uid://bsqlx76yxqdv2" path="res://img/bar-bowl_pixel.png" id="10_yc10j"]
@@ -29,6 +29,7 @@
 [ext_resource type="Texture2D" uid="uid://dupwy3216vkhh" path="res://img/HL2_2.jpg" id="22_og1vs"]
 [ext_resource type="Texture2D" uid="uid://cd6eo3ws0bcf0" path="res://img/HL2_3.png" id="23_2wyq8"]
 [ext_resource type="VideoStream" uid="uid://b4vrygd6g7k0b" path="res://img/HL2_4.ogv" id="24_vxglm"]
+[ext_resource type="AudioStream" uid="uid://b7ktmlhcgkeyu" path="res://audio/Portfolio Barkeeper.mp3" id="25_152kg"]
 [ext_resource type="Material" uid="uid://cacihborfgasx" path="res://models/materials/new_standard_material_3d.tres" id="25_fuf3a"]
 [ext_resource type="PackedScene" uid="uid://wkewrd4huthb" path="res://models/barrel.tscn" id="26_pibwh"]
 [ext_resource type="Texture2D" uid="uid://cow3ahnqxfy7i" path="res://img/Kohmi.png" id="27_c6pm6"]
@@ -45,6 +46,7 @@
 [ext_resource type="Texture2D" uid="uid://nvpqdebvdykq" path="res://img/Kohmi_5.png" id="34_txyw0"]
 [ext_resource type="Texture2D" uid="uid://lyqyhsbcvjto" path="res://img/Kohmi_4.png" id="35_vc5cj"]
 [ext_resource type="Texture2D" uid="uid://bfun6avete5q2" path="res://img/Kohmi_3.png" id="36_nvyfr"]
+[ext_resource type="AudioStream" uid="uid://dpdp4oac28nft" path="res://audio/Portfolio HL2.mp3" id="37_r4e17"]
 [ext_resource type="PackedScene" uid="uid://byrpnjje44v2a" path="res://models/Kohmi_robot.glb" id="37_ty1g6"]
 [ext_resource type="Texture2D" uid="uid://camtxiex82t3d" path="res://img/GameDesign.jpg" id="38_vc5cj"]
 [ext_resource type="Texture2D" uid="uid://b5m3buu5gtxcg" path="res://img/GameDesign_3.png" id="39_nvyfr"]
@@ -59,7 +61,14 @@
 [ext_resource type="VideoStream" uid="uid://8u3j8kiua7fl" path="res://img/Gameplay.ogv" id="47_dnhof"]
 [ext_resource type="AudioStream" uid="uid://oo4mqkp36uc3" path="res://audio/Gameplay.mp3" id="49_j2jfr"]
 [ext_resource type="AudioStream" uid="uid://dpbeuvfyrhc40" path="res://audio/Tonight you belong to me but youre alone in an abandoned mall.mp3" id="50_1v6qk"]
+[ext_resource type="AudioStream" uid="uid://p8w6fk3kwmy0" path="res://audio/Portfolio Kohmi.mp3" id="50_y57op"]
 [ext_resource type="AudioStream" uid="uid://kf5bb2bwi3ff" path="res://audio/workTillDawn.mp3" id="55_augu2"]
+[ext_resource type="AudioStream" uid="uid://deeeqxwhs6xuk" path="res://audio/Portfolio Game Design.mp3" id="57_mlv25"]
+[ext_resource type="AudioStream" uid="uid://ci6wv6wx3jqbr" path="res://audio/Portfolio Game Jam.mp3" id="65_a82wo"]
+[ext_resource type="AudioStream" uid="uid://cxo3s5pmnc5v2" path="res://audio/Portfolio Outroi.mp3" id="66_gdvew"]
+[ext_resource type="PackedScene" uid="uid://crnfaa0hkmb7s" path="res://scenes/sign.tscn" id="67_152kg"]
+[ext_resource type="PackedScene" uid="uid://5ktkxwbqdk1m" path="res://scenes/cutout.tscn" id="68_r4e17"]
+[ext_resource type="PackedScene" uid="uid://cdf3tinjdhyu6" path="res://models/Stylized_Lantern.glb" id="69_y57op"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_sgp6g"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -107,7 +116,17 @@ size = Vector3(0.1932129, 2.4051514, 2.5654297)
 viewport_path = NodePath("Game Jam/SubViewport")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_mi1dg"]
-size = Vector3(2.9824219, 1, 0.9489746)
+size = Vector3(2.9824219, 1, 0.33288574)
+
+[sub_resource type="QuadMesh" id="QuadMesh_licdj"]
+size = Vector2(0.8, 0.2)
+
+[sub_resource type="PrismMesh" id="PrismMesh_x1to3"]
+size = Vector3(0.5, 0.5, 0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mi1dg"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_2oq17"]
 
 [node name="Main" type="Node3D" unique_id=1995398953]
 script = ExtResource("1_dnhof")
@@ -124,7 +143,7 @@ transform = Transform3D(11.01, 0, 0, 0, 11.01, 0, 0, 0, 11.01, 0, 0, 0)
 shape = SubResource("WorldBoundaryShape3D_licdj")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="World/Floor" unique_id=977081040]
-transform = Transform3D(6.9730573, 0, 0, 0, 2.4646988, 0, 0, 0, 9.109305, 0.0055898437, -2.1654729e-07, -0.002511429)
+transform = Transform3D(6.9730573, 0, 0, 0, 2.4646988, 0, 0, 0, 9.109305, 0.0043856674, -1.2992838e-07, -0.0015620856)
 mesh = SubResource("PlaneMesh_licdj")
 surface_material_override/0 = SubResource("StandardMaterial3D_dp3eg")
 
@@ -148,12 +167,18 @@ visible = false
 material_override = SubResource("StandardMaterial3D_1v6qk")
 mesh = SubResource("PlaneMesh_licdj")
 
+[node name="Neon Light" parent="World" unique_id=724810367 instance=ExtResource("4_kf5aa")]
+transform = Transform3D(-5.9604645e-08, 1, 4.3711385e-08, 8.742278e-08, -4.371138e-08, 1, 1, 5.960465e-08, -8.742278e-08, 10.246307, 3.006362, 4.5274963)
+
+[node name="Neon Light2" parent="World" unique_id=163368462 instance=ExtResource("4_kf5aa")]
+transform = Transform3D(-1, -1.0331604e-07, 8.742278e-08, 8.742278e-08, -4.371138e-08, 1, -1.0331604e-07, 1, 4.371139e-08, 1.4287815, 3.006362, -0.17197704)
+
 [node name="Player" parent="." unique_id=1000146956 instance=ExtResource("2_0wfyh")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.10023141, 1.0628759, 1.4760946)
 
 [node name="Speech Bubble" parent="." unique_id=1048799684 instance=ExtResource("1_o5qli")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.042712092, 0.8008492, 0.04490161)
-stream = ExtResource("5_j2jfr")
+stream = ExtResource("7_1epgm")
 
 [node name="Barkeeping" type="Node" parent="." unique_id=1494295590]
 
@@ -305,7 +330,19 @@ audio = ExtResource("22_ids8r")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="Barkeeping" unique_id=1388334092]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.947752, 1.7586081, -8.79054)
+visible = false
 light_color = Color(0.87256265, 0.7363996, 0.15577012, 1)
+
+[node name="Speech Bubble" parent="Barkeeping" unique_id=1501186409 instance=ExtResource("1_o5qli")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.138818, 0.8008492, -8.012722)
+stream = ExtResource("25_152kg")
+
+[node name="SpotLightCustom" parent="Barkeeping" unique_id=165341411 instance=ExtResource("34_tm6hj")]
+transform = Transform3D(0.83524615, 0.2636312, -0.48255837, 1.1990074e-08, 0.8775761, 0.47943723, 0.5498763, -0.4004481, 0.73299205, -14.345463, 2.6125753, -2.8645499)
+light_color = Color(0.8991667, 0.71646243, 0.438015, 1)
+spot_range = 21.436
+spot_attenuation = 0.56
+spot_angle = 35.67
 
 [node name="HalfLife2" type="Node" parent="." unique_id=840853592]
 
@@ -433,12 +470,16 @@ min_energy = 0.1
 max_energy = 0.5
 flicker_speed = 5.0
 
-[node name="SpotLightCustom" parent="HalfLife2" unique_id=165341411 instance=ExtResource("34_tm6hj")]
+[node name="SpotLightCustom" parent="HalfLife2" unique_id=1933428253 instance=ExtResource("34_tm6hj")]
 transform = Transform3D(-0.79079795, 0.2036012, -0.57722193, 8.24444e-08, -0.943054, -0.33263978, -0.6120773, -0.2630509, 0.74576515, -14.018645, 0.25665784, -13.991259)
 light_color = Color(0, 0.42745098, 0.99607843, 1)
 light_energy = 15.0
 spot_range = 6.0
 spot_angle = 38.0
+
+[node name="Speech Bubble" parent="HalfLife2" unique_id=1276706259 instance=ExtResource("1_o5qli")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.966733, 0.80085015, -21.175543)
+stream = ExtResource("37_r4e17")
 
 [node name="Kohmi" type="Node" parent="." unique_id=701975068]
 
@@ -558,6 +599,10 @@ light_energy = 15.0
 spot_range = 6.6
 spot_angle = 36.0
 
+[node name="Speech Bubble" parent="Kohmi" unique_id=1140500316 instance=ExtResource("1_o5qli")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.7220755, 0.80085015, -21.755413)
+stream = ExtResource("50_y57op")
+
 [node name="Game Design" type="Node" parent="." unique_id=1645752280]
 
 [node name="Sprites" type="Node" parent="Game Design" unique_id=1045428173]
@@ -627,11 +672,15 @@ transform = Transform3D(-0.856916, 0, -0.51545596, 0, 1, 0, 0.51545596, 0, -0.85
 shape = SubResource("BoxShape3D_licdj")
 debug_color = Color(0, 0.6, 0.69803923, 1)
 
-[node name="Neon Light" parent="Game Design" unique_id=724810367 instance=ExtResource("4_kf5aa")]
+[node name="Neon Light" parent="Game Design" unique_id=2106786108 instance=ExtResource("4_kf5aa")]
 transform = Transform3D(-5.9604645e-08, 1, 4.3711385e-08, 8.742278e-08, -4.371138e-08, 1, 1, 5.960465e-08, -8.742278e-08, 10.944354, 3.006362, -10.522682)
 
 [node name="Neon Light2" parent="Game Design" unique_id=2055561225 instance=ExtResource("4_kf5aa")]
 transform = Transform3D(-5.9604645e-08, 1, 4.3711385e-08, 8.742278e-08, -4.371138e-08, 1, 1, 5.960465e-08, -8.742278e-08, 4.9948263, 3.006362, -10.522682)
+
+[node name="Speech Bubble" parent="Game Design" unique_id=114735851 instance=ExtResource("1_o5qli")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.117854, 0.80085015, -10.382753)
+stream = ExtResource("57_mlv25")
 
 [node name="Game Jam" type="Node" parent="." unique_id=1793738316]
 
@@ -724,6 +773,22 @@ transform = Transform3D(-0.856916, 0, -0.51545596, 0, 1, 0, 0.51545596, 0, -0.85
 shape = SubResource("BoxShape3D_licdj")
 debug_color = Color(0, 0.6, 0.69803923, 1)
 
+[node name="Speech Bubble" parent="Game Jam" unique_id=1704777918 instance=ExtResource("1_o5qli")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.141678, 0.80085015, -1.9083414)
+stream = ExtResource("65_a82wo")
+
+[node name="SpotLightCustom" parent="Game Jam" unique_id=96067614 instance=ExtResource("34_tm6hj")]
+transform = Transform3D(-0.48355103, -4.2273374e-08, -0.8753162, 8.742278e-08, -1, 3.5527137e-15, -0.8753162, -7.652257e-08, 0.48355103, 3.7130768, 0.11654711, 1.91844)
+light_color = Color(0.2863767, 0.6367695, 0.24625385, 1)
+spot_range = 6.2051015
+spot_angle = 30.021217
+
+[node name="SpotLightCustom2" parent="Game Jam" unique_id=1756954612 instance=ExtResource("34_tm6hj")]
+transform = Transform3D(-0.75283617, -0.4829631, 0.4471962, -0.24572374, 0.83651626, 0.48975545, -0.6106207, 0.2588189, -0.7484352, 14.629088, 2.655243, -3.5860698)
+light_color = Color(0.2863767, 0.6367695, 0.24625385, 1)
+spot_range = 8.457598
+spot_angle = 30.021217
+
 [node name="AudioTrigger" type="Node" parent="." unique_id=1058868465]
 
 [node name="TriggerBarkeeping" type="Area3D" parent="AudioTrigger" unique_id=2003835894]
@@ -755,7 +820,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.917021, 9.536743e-07, -13.
 collision_mask = 2
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="AudioTrigger/TriggerGameDesign" unique_id=895452023]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.49936914, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.49936914, -0.30804443)
 shape = SubResource("BoxShape3D_mi1dg")
 
 [node name="TriggerGameJam" type="Area3D" parent="AudioTrigger" unique_id=657989738]
@@ -774,17 +839,68 @@ collision_mask = 2
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.49936914, -0.77374697)
 shape = SubResource("BoxShape3D_mi1dg")
 
-[node name="SpotLightCustom" parent="." unique_id=96067614 instance=ExtResource("34_tm6hj")]
-transform = Transform3D(-0.48355103, -4.2273374e-08, -0.8753162, 8.742278e-08, -1, 3.5527137e-15, -0.8753162, -7.652257e-08, 0.48355103, 3.7130768, 0.11654711, 1.91844)
-light_color = Color(0.2863767, 0.6367695, 0.24625385, 1)
-spot_range = 6.2051015
-spot_angle = 30.021217
+[node name="Speech Bubble2" parent="." unique_id=1697830811 instance=ExtResource("1_o5qli")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.340127, 0.80085015, 4.716319)
+stream = ExtResource("66_gdvew")
 
-[node name="SpotLightCustom2" parent="." unique_id=1756954612 instance=ExtResource("34_tm6hj")]
-transform = Transform3D(-0.7528361, -0.48296306, 0.4471962, -0.24572372, 0.83651626, 0.4897554, -0.6106206, 0.25881892, -0.7484352, 14.629088, 2.655243, -3.5860698)
-light_color = Color(0.2863767, 0.6367695, 0.24625385, 1)
-spot_range = 8.457598
-spot_angle = 30.021217
+[node name="Sign" parent="." unique_id=517379231 instance=ExtResource("67_152kg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.121623695, 1.6786225, -4.3539963)
+text = "Barkeeper"
+
+[node name="Sign2" parent="." unique_id=2063343200 instance=ExtResource("67_152kg")]
+transform = Transform3D(2.9802322e-08, 0, 1, 0, 1, 0, -1, 0, 2.9802322e-08, -17.384773, 1.6786225, -17.086575)
+text = "HalfLife2"
+
+[node name="Sign3" parent="." unique_id=617223399 instance=ExtResource("67_152kg")]
+transform = Transform3D(-1.172251e-07, 0, -1, 0, 1, 0, 1, 0, -1.172251e-07, 2.3690562, 1.6786225, -16.252214)
+text = "Kohmi"
+
+[node name="Sign4" parent="." unique_id=831082934 instance=ExtResource("67_152kg")]
+transform = Transform3D(-1, 0, 1.6093648e-07, 0, 1, 0, -1.6093648e-07, 0, -1, 13.466101, 1.6786225, -7.614403)
+text = "Game Design"
+
+[node name="Sign5" parent="." unique_id=638772672 instance=ExtResource("67_152kg")]
+transform = Transform3D(2.0464788e-07, 0, 1, 0, 1, 0, -1, 0, 2.0464788e-07, 3.623928, 1.6786225, -2.7191525)
+text = "Game Jam"
+
+[node name="Arrow" type="Node3D" parent="." unique_id=1375897796]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.391, 1.481, -0.378)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Arrow" unique_id=1764273047]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.0036504269)
+mesh = SubResource("QuadMesh_licdj")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Arrow" unique_id=2038536801]
+transform = Transform3D(-4.3711385e-08, -1, 4.371139e-08, 1, -4.371139e-08, -4.371139e-08, 4.371139e-08, 4.371139e-08, 1, -0.6377295, 0, 0.0050606728)
+mesh = SubResource("PrismMesh_x1to3")
+
+[node name="Label3D" type="Label3D" parent="Arrow" unique_id=647623348]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0001423657, 0.24163318, 0.0072476864)
+pixel_size = 0.001
+modulate = Color(0.25490198, 0.25490198, 0.25490198, 1)
+text = "This Way"
+font_size = 126
+outline_size = 0
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Arrow" unique_id=19650075]
+transform = Transform3D(1.4083323, 0, 0, 0, 0.7294463, 0, 0, 0, 0.99999994, -0.21185935, 0, 0.0030777454)
+material_override = SubResource("StandardMaterial3D_mi1dg")
+mesh = SubResource("QuadMesh_2oq17")
+
+[node name="Cutout" parent="." unique_id=1946948881 instance=ExtResource("68_r4e17")]
+transform = Transform3D(0.82931334, 0, -0.5587839, 0, 1, 0, 0.5587839, 0, 0.82931334, 5.147254, 0.01938343, 3.3599966)
+
+[node name="SpotLightCustom" parent="." unique_id=1627301725 instance=ExtResource("34_tm6hj")]
+transform = Transform3D(0.7415302, -0.24385704, 0.6250335, 0, 0.93160725, 0.36346692, -0.67091966, -0.26952165, 0.6908149, 7.7312407, 2.6794868, 6.1413684)
+spot_attenuation = -0.29
+spot_angle = 32.25
+
+[node name="Stylized_Lantern2" parent="." unique_id=1304094788 instance=ExtResource("69_y57op")]
+transform = Transform3D(0.14, 0, 0, 0, 0.14, 0, 0, 0, 0.14, -5.9756174, 0.9908756, -4.0313296)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Stylized_Lantern2" unique_id=1647156232]
+transform = Transform3D(7.142857, 0, 0, 0, 7.142857, 0, 0, 0, 7.142857, 0, 0.9480891, 0)
+light_color = Color(0.6121305, 0.56083345, 0.17830423, 1)
 
 [connection signal="body_entered" from="AudioTrigger/TriggerBarkeeping" to="." method="_on_trigger_barkeeping_body_entered"]
 [connection signal="body_entered" from="AudioTrigger/TriggerHL2" to="." method="_on_trigger_hl_2_body_entered"]

@@ -28,6 +28,7 @@ func _ready() -> void:
 	roof.visible = true
 
 
+
 func _on_trigger_barkeeping_body_entered(body: Node3D) -> void:
 	collision_bar.disabled = true
 	

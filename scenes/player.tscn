@@ -32,6 +32,297 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6115533, 0)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.056222677, -0.06862979)
 
 [node name="RayCast3D" type="RayCast3D" parent="Head" unique_id=821590014]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.39051622)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.055351138, -0.39051622)
 target_position = Vector3(0, 0, -1.5)
 collision_mask = 4
+
+[node name="Menu" type="Control" parent="." unique_id=757500897]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Panel" type="Panel" parent="Menu" unique_id=2140756454]
+layout_mode = 0
+offset_right = 1926.5287
+offset_bottom = 1082.0
+
+[node name="MarginContainer" type="MarginContainer" parent="Menu" unique_id=1820664593]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_right = 30
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Menu/MarginContainer" unique_id=1314478400]
+layout_mode = 2
+theme_override_constants/separation = 35
+
+[node name="Links" type="VBoxContainer" parent="Menu/MarginContainer/VBoxContainer" unique_id=849462600]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Menu/MarginContainer/VBoxContainer/Links" unique_id=1972572696]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "Links"
+
+[node name="Label2" type="Label" parent="Menu/MarginContainer/VBoxContainer/Links" unique_id=1923703678]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Menu/MarginContainer/VBoxContainer/Links" unique_id=1225550652]
+layout_mode = 2
+theme_override_constants/separation = 21
+
+[node name="Label" type="Label" parent="Menu/MarginContainer/VBoxContainer/Links/HBoxContainer" unique_id=713262058]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "HalfLife2 Animation"
+
+[node name="LinkButton" type="LinkButton" parent="Menu/MarginContainer/VBoxContainer/Links/HBoxContainer" unique_id=882461267]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "https://www.youtube.com/watch?v=OZ02KT2Ms_g"
+uri = "https://www.youtube.com/watch?v=OZ02KT2Ms_g"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Menu/MarginContainer/VBoxContainer/Links" unique_id=624935253]
+layout_mode = 2
+theme_override_constants/separation = 21
+
+[node name="Label" type="Label" parent="Menu/MarginContainer/VBoxContainer/Links/HBoxContainer2" unique_id=1706765458]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Kohmi"
+
+[node name="LinkButton" type="LinkButton" parent="Menu/MarginContainer/VBoxContainer/Links/HBoxContainer2" unique_id=787132259]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "https://github.com/jw-push/kohmi_games_v2/releases/tag/v1.0"
+uri = "https://github.com/jw-push/kohmi_games_v2/releases/tag/v1.0"
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="Menu/MarginContainer/VBoxContainer/Links" unique_id=391121804]
+layout_mode = 2
+theme_override_constants/separation = 21
+
+[node name="Label" type="Label" parent="Menu/MarginContainer/VBoxContainer/Links/HBoxContainer3" unique_id=707381814]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Game Design"
+
+[node name="LinkButton" type="LinkButton" parent="Menu/MarginContainer/VBoxContainer/Links/HBoxContainer3" unique_id=428257484]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "https://github.com/jw-push/Nine-Lives-Later/releases"
+uri = "https://github.com/jw-push/Nine-Lives-Later/releases"
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="Menu/MarginContainer/VBoxContainer/Links" unique_id=8148361]
+layout_mode = 2
+theme_override_constants/separation = 21
+
+[node name="Label" type="Label" parent="Menu/MarginContainer/VBoxContainer/Links/HBoxContainer4" unique_id=1022669989]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Game Design Story"
+
+[node name="LinkButton" type="LinkButton" parent="Menu/MarginContainer/VBoxContainer/Links/HBoxContainer4" unique_id=1073866543]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "https://github.com/jw-push/Nine-Lives-Later/blob/main/Spieleanleitung.pdf"
+uri = "https://github.com/jw-push/Nine-Lives-Later/blob/main/Spieleanleitung.pdf"
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="Menu/MarginContainer/VBoxContainer/Links" unique_id=961479978]
+layout_mode = 2
+theme_override_constants/separation = 21
+
+[node name="Label" type="Label" parent="Menu/MarginContainer/VBoxContainer/Links/HBoxContainer5" unique_id=1118159626]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Game Jam"
+
+[node name="LinkButton" type="LinkButton" parent="Menu/MarginContainer/VBoxContainer/Links/HBoxContainer5" unique_id=1192496804]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "https://github.com/jw-push/Game-Jam-2025/releases"
+uri = "https://github.com/jw-push/Game-Jam-2025/releases"
+
+[node name="Conrols" type="VBoxContainer" parent="Menu/MarginContainer/VBoxContainer" unique_id=1671832468]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Menu/MarginContainer/VBoxContainer/Conrols" unique_id=307860706]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "Controls"
+
+[node name="Label2" type="Label" parent="Menu/MarginContainer/VBoxContainer/Conrols" unique_id=97317446]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Menu/MarginContainer/VBoxContainer/Conrols" unique_id=1970862691]
+layout_mode = 2
+theme_override_constants/separation = 21
+
+[node name="Label2" type="Label" parent="Menu/MarginContainer/VBoxContainer/Conrols/HBoxContainer" unique_id=1250297218]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "W"
+
+[node name="Label" type="Label" parent="Menu/MarginContainer/VBoxContainer/Conrols/HBoxContainer" unique_id=444266145]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Walk forward"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Menu/MarginContainer/VBoxContainer/Conrols" unique_id=87592968]
+layout_mode = 2
+theme_override_constants/separation = 21
+
+[node name="Label2" type="Label" parent="Menu/MarginContainer/VBoxContainer/Conrols/HBoxContainer2" unique_id=52311100]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "A"
+
+[node name="Label" type="Label" parent="Menu/MarginContainer/VBoxContainer/Conrols/HBoxContainer2" unique_id=724072067]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Walk right"
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="Menu/MarginContainer/VBoxContainer/Conrols" unique_id=423860281]
+layout_mode = 2
+theme_override_constants/separation = 21
+
+[node name="Label2" type="Label" parent="Menu/MarginContainer/VBoxContainer/Conrols/HBoxContainer4" unique_id=659917014]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "S"
+
+[node name="Label" type="Label" parent="Menu/MarginContainer/VBoxContainer/Conrols/HBoxContainer4" unique_id=902623979]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Walk back"
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="Menu/MarginContainer/VBoxContainer/Conrols" unique_id=1262845748]
+layout_mode = 2
+theme_override_constants/separation = 21
+
+[node name="Label2" type="Label" parent="Menu/MarginContainer/VBoxContainer/Conrols/HBoxContainer3" unique_id=1078742526]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "D"
+
+[node name="Label" type="Label" parent="Menu/MarginContainer/VBoxContainer/Conrols/HBoxContainer3" unique_id=1972113896]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Walk left"
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="Menu/MarginContainer/VBoxContainer/Conrols" unique_id=1167177818]
+layout_mode = 2
+theme_override_constants/separation = 21
+
+[node name="Label2" type="Label" parent="Menu/MarginContainer/VBoxContainer/Conrols/HBoxContainer5" unique_id=474991448]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "E"
+
+[node name="Label" type="Label" parent="Menu/MarginContainer/VBoxContainer/Conrols/HBoxContainer5" unique_id=1507196185]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Interact"
+
+[node name="HBoxContainer6" type="HBoxContainer" parent="Menu/MarginContainer/VBoxContainer/Conrols" unique_id=905057251]
+layout_mode = 2
+theme_override_constants/separation = 21
+
+[node name="Label2" type="Label" parent="Menu/MarginContainer/VBoxContainer/Conrols/HBoxContainer6" unique_id=1794571737]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Esc"
+
+[node name="Label" type="Label" parent="Menu/MarginContainer/VBoxContainer/Conrols/HBoxContainer6" unique_id=1328508467]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Menu"
+
+[node name="HBoxContainer7" type="HBoxContainer" parent="Menu/MarginContainer/VBoxContainer/Conrols" unique_id=33749473]
+layout_mode = 2
+theme_override_constants/separation = 21
+
+[node name="Label2" type="Label" parent="Menu/MarginContainer/VBoxContainer/Conrols/HBoxContainer7" unique_id=372500130]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Volume"
+
+[node name="VolSlider" type="HSlider" parent="Menu/MarginContainer/VBoxContainer/Conrols/HBoxContainer7" unique_id=2047943860]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+value = 50.0
+
+[node name="UI" type="Control" parent="." unique_id=794025792]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Popup" type="Control" parent="UI" unique_id=635957975]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+
+[node name="ColorRect" type="ColorRect" parent="UI/Popup" unique_id=2088824241]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.41568628, 0.41568628, 0.41568628, 0.44313726)
+
+[node name="Label" type="Label" parent="UI/Popup" unique_id=875070461]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 20
+text = "E"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Crosshair" type="ColorRect" parent="UI" unique_id=1856112881]
+custom_maximum_size = Vector2(5, 5)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -15.0
+offset_top = -15.0
+offset_right = 15.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 1, 1, 0.5137255)
